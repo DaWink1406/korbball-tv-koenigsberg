@@ -1,0 +1,8085 @@
+{
+ "saison": "2026/2027",
+ "ligen": {
+  "2026060005": {
+   "id": "2026060005",
+   "titel": "Bezirksklasse A2 - Frauen - 2026/2027",
+   "quelle": "https://www.korbball-bayern.de/programm/tabellen/2026060005",
+   "spieltage": [
+    {
+     "spieltag": 1,
+     "datum": "2026-10-10",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 1,
+       "zeit": "17:30",
+       "heim": "SF Waldsachsen I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        7,
+        8
+       ]
+      },
+      {
+       "nr": 2,
+       "zeit": "18:05",
+       "heim": "TV Königsberg I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": [
+        12,
+        14
+       ]
+      },
+      {
+       "nr": 3,
+       "zeit": "18:40",
+       "heim": "SF Waldsachsen I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": [
+        6,
+        5
+       ]
+      },
+      {
+       "nr": 4,
+       "zeit": "19:15",
+       "heim": "SV Friesenhausen I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        8,
+        12
+       ]
+      },
+      {
+       "nr": 5,
+       "zeit": "19:50",
+       "heim": "SV Schweinshaupten I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": [
+        3,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 2,
+     "datum": "2026-10-18",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 6,
+       "zeit": "14:40",
+       "heim": "SV Rügheim I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        14,
+        2
+       ]
+      },
+      {
+       "nr": 7,
+       "zeit": "15:15",
+       "heim": "DJK Hirschfeld I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        6,
+        9
+       ]
+      },
+      {
+       "nr": 8,
+       "zeit": "15:50",
+       "heim": "SF Waldsachsen I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        4,
+        8
+       ]
+      },
+      {
+       "nr": 9,
+       "zeit": "16:25",
+       "heim": "SC Hesselbach I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": [
+        7,
+        8
+       ]
+      },
+      {
+       "nr": 10,
+       "zeit": "17:00",
+       "heim": "SF Waldsachsen I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        6,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 3,
+     "datum": "2026-10-24",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 11,
+       "zeit": "17:45",
+       "heim": "SV Friesenhausen I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": [
+        6,
+        10
+       ]
+      },
+      {
+       "nr": 12,
+       "zeit": "18:20",
+       "heim": "TV Königsberg I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": [
+        7,
+        7
+       ]
+      },
+      {
+       "nr": 13,
+       "zeit": "18:55",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        3,
+        11
+       ]
+      },
+      {
+       "nr": 14,
+       "zeit": "19:30",
+       "heim": "SV Friesenhausen I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": [
+        5,
+        11
+       ]
+      },
+      {
+       "nr": 15,
+       "zeit": "20:05",
+       "heim": "TV Königsberg I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        7,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 4,
+     "datum": "2026-11-08",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 16,
+       "zeit": "10:50",
+       "heim": "SV Friesenhausen I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": [
+        9,
+        12
+       ]
+      },
+      {
+       "nr": 17,
+       "zeit": "11:25",
+       "heim": "SF Waldsachsen I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        9,
+        4
+       ]
+      },
+      {
+       "nr": 18,
+       "zeit": "12:00",
+       "heim": "SV Friesenhausen I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        4,
+        4
+       ]
+      },
+      {
+       "nr": 19,
+       "zeit": "12:35",
+       "heim": "SF Waldsachsen I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": [
+        6,
+        7
+       ]
+      },
+      {
+       "nr": 20,
+       "zeit": "13:10",
+       "heim": "SC Hesselbach I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        7,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 5,
+     "datum": "2026-11-15",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 21,
+       "zeit": "13:35",
+       "heim": "SF Waldsachsen I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        7,
+        10
+       ]
+      },
+      {
+       "nr": 22,
+       "zeit": "14:10",
+       "heim": "DJK Dürrfeld I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        1,
+        10
+       ]
+      },
+      {
+       "nr": 23,
+       "zeit": "14:45",
+       "heim": "SF Waldsachsen I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": [
+        7,
+        6
+       ]
+      },
+      {
+       "nr": 24,
+       "zeit": "15:20",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        11,
+        10
+       ]
+      },
+      {
+       "nr": 25,
+       "zeit": "15:55",
+       "heim": "DJK Dürrfeld I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": [
+        4,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 6,
+     "datum": "2026-11-29",
+     "halle": "SC Hesselbach",
+     "spiele": [
+      {
+       "nr": 26,
+       "zeit": "12:20",
+       "heim": "TV Königsberg I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        9,
+        12
+       ]
+      },
+      {
+       "nr": 27,
+       "zeit": "12:55",
+       "heim": "DJK Dürrfeld I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        5,
+        9
+       ]
+      },
+      {
+       "nr": 28,
+       "zeit": "13:30",
+       "heim": "TV Königsberg I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": [
+        10,
+        11
+       ]
+      },
+      {
+       "nr": 29,
+       "zeit": "14:05",
+       "heim": "DJK Dürrfeld I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        7,
+        2
+       ]
+      },
+      {
+       "nr": 30,
+       "zeit": "14:40",
+       "heim": "SV Rügheim I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": [
+        11,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 7,
+     "datum": "2026-12-12",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 31,
+       "zeit": "17:30",
+       "heim": "SV Schweinshaupten I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        5,
+        14
+       ]
+      },
+      {
+       "nr": 32,
+       "zeit": "18:05",
+       "heim": "SV Friesenhausen I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        3,
+        16
+       ]
+      },
+      {
+       "nr": 33,
+       "zeit": "18:40",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        7,
+        5
+       ]
+      },
+      {
+       "nr": 34,
+       "zeit": "19:15",
+       "heim": "SV Rügheim I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        8,
+        5
+       ]
+      },
+      {
+       "nr": 35,
+       "zeit": "19:50",
+       "heim": "SV Friesenhausen I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        7,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 8,
+     "datum": "2027-01-10",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 36,
+       "zeit": "14:40",
+       "heim": "SV Schweinshaupten I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 37,
+       "zeit": "15:15",
+       "heim": "SV Friesenhausen I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 38,
+       "zeit": "15:50",
+       "heim": "DJK Dürrfeld I",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 39,
+       "zeit": "16:25",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 40,
+       "zeit": "17:00",
+       "heim": "DJK Dürrfeld I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 9,
+     "datum": "2027-01-16",
+     "halle": "Alexander-von-Humboldt Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 41,
+       "zeit": "17:30",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 42,
+       "zeit": "18:05",
+       "heim": "DJK Hirschfeld I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 43,
+       "zeit": "18:40",
+       "heim": "SC Hesselbach I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 44,
+       "zeit": "19:15",
+       "heim": "DJK Hirschfeld I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 45,
+       "zeit": "19:50",
+       "heim": "SC Hesselbach I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 10,
+     "datum": "2027-01-31",
+     "halle": "SC Hesselbach",
+     "spiele": [
+      {
+       "nr": 46,
+       "zeit": "13:15",
+       "heim": "SC Hesselbach I",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 47,
+       "zeit": "13:50",
+       "heim": "TSV Schonungen II",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 48,
+       "zeit": "14:25",
+       "heim": "DJK Hirschfeld I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 49,
+       "zeit": "15:00",
+       "heim": "SV Rügheim I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 50,
+       "zeit": "15:35",
+       "heim": "TSV Schonungen II",
+       "gast": "DJK Hirschfeld I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 11,
+     "datum": "2027-02-14",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 51,
+       "zeit": "10:50",
+       "heim": "SV Rügheim I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 52,
+       "zeit": "11:25",
+       "heim": "DJK Dürrfeld I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 53,
+       "zeit": "12:00",
+       "heim": "TSV Schonungen II",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 54,
+       "zeit": "12:35",
+       "heim": "SV Schweinshaupten I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 55,
+       "zeit": "13:10",
+       "heim": "TSV Schonungen II",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 12,
+     "datum": "2027-02-21",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 56,
+       "zeit": "12:20",
+       "heim": "TSV Schonungen II",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 57,
+       "zeit": "12:55",
+       "heim": "SV Rügheim I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 58,
+       "zeit": "13:30",
+       "heim": "TSV Schonungen II",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 59,
+       "zeit": "14:05",
+       "heim": "SV Rügheim I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 60,
+       "zeit": "14:40",
+       "heim": "DJK Dürrfeld I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 13,
+     "datum": "2027-03-13",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 61,
+       "zeit": "17:30",
+       "heim": "TV Königsberg I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 62,
+       "zeit": "18:05",
+       "heim": "SC Hesselbach I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 63,
+       "zeit": "18:40",
+       "heim": "DJK Hirschfeld I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 64,
+       "zeit": "19:15",
+       "heim": "SC Hesselbach I",
+       "gast": "SF Waldsachsen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 65,
+       "zeit": "19:50",
+       "heim": "DJK Hirschfeld I",
+       "gast": "DJK Dürrfeld I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 14,
+     "datum": "2027-03-06",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 66,
+       "zeit": "17:15",
+       "heim": "TSV Schonungen II",
+       "gast": "SC Hesselbach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 67,
+       "zeit": "17:50",
+       "heim": "DJK Hirschfeld I",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 68,
+       "zeit": "18:25",
+       "heim": "SC Hesselbach I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 69,
+       "zeit": "19:00",
+       "heim": "TSV Schonungen II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 70,
+       "zeit": "19:35",
+       "heim": "SV Rügheim I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 71,
+       "zeit": "20:10",
+       "heim": "DJK Hirschfeld I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 72,
+       "zeit": "20:45",
+       "heim": "TV Königsberg I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      }
+     ]
+    }
+   ],
+   "tabellen": {
+    "1": [
+     {
+      "platz": 1,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 17,
+      "koerbe_minus": 15,
+      "differenz": 2,
+      "punkte": 4
+     },
+     {
+      "platz": 2,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 24,
+      "koerbe_minus": 22,
+      "differenz": 2,
+      "punkte": 3
+     },
+     {
+      "platz": 3,
+      "verein": "SF Waldsachsen I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 13,
+      "koerbe_minus": 13,
+      "differenz": 0,
+      "punkte": 3
+     },
+     {
+      "platz": 4,
+      "verein": "SV Friesenhausen I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 16,
+      "koerbe_minus": 19,
+      "differenz": -3,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 8,
+      "koerbe_minus": 9,
+      "differenz": -1,
+      "punkte": 1
+     },
+     {
+      "platz": 6,
+      "verein": "SV Rügheim I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "SC Hesselbach I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 9,
+      "verein": "TSV Schonungen II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     }
+    ],
+    "2": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 22,
+      "koerbe_minus": 6,
+      "differenz": 16,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "SF Waldsachsen I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 23,
+      "koerbe_minus": 25,
+      "differenz": -2,
+      "punkte": 6
+     },
+     {
+      "platz": 3,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 17,
+      "koerbe_minus": 15,
+      "differenz": 2,
+      "punkte": 4
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 24,
+      "koerbe_minus": 22,
+      "differenz": 2,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Schonungen II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 13,
+      "koerbe_minus": 12,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 14,
+      "koerbe_minus": 16,
+      "differenz": -2,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "SV Friesenhausen I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 16,
+      "koerbe_minus": 19,
+      "differenz": -3,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 8,
+      "koerbe_minus": 9,
+      "differenz": -1,
+      "punkte": 1
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 22,
+      "differenz": -13,
+      "punkte": 0
+     }
+    ],
+    "3": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 47,
+      "koerbe_minus": 16,
+      "differenz": 31,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 30,
+      "koerbe_minus": 32,
+      "differenz": -2,
+      "punkte": 7
+     },
+     {
+      "platz": 3,
+      "verein": "SF Waldsachsen I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 23,
+      "koerbe_minus": 25,
+      "differenz": -2,
+      "punkte": 6
+     },
+     {
+      "platz": 4,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 2,
+      "niederlagen": 1,
+      "koerbe_plus": 26,
+      "koerbe_minus": 21,
+      "differenz": 5,
+      "punkte": 5
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 43,
+      "differenz": -5,
+      "punkte": 4
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Schonungen II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 13,
+      "koerbe_minus": 12,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 14,
+      "koerbe_minus": 16,
+      "differenz": -2,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "SV Friesenhausen I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 27,
+      "koerbe_minus": 40,
+      "differenz": -13,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 22,
+      "differenz": -13,
+      "punkte": 0
+     }
+    ],
+    "4": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 47,
+      "koerbe_minus": 16,
+      "differenz": 31,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "SF Waldsachsen I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 38,
+      "koerbe_minus": 36,
+      "differenz": 2,
+      "punkte": 9
+     },
+     {
+      "platz": 3,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 33,
+      "koerbe_minus": 31,
+      "differenz": 2,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Schonungen II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 33,
+      "koerbe_minus": 23,
+      "differenz": 10,
+      "punkte": 7
+     },
+     {
+      "platz": 5,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 30,
+      "koerbe_minus": 32,
+      "differenz": -2,
+      "punkte": 7
+     },
+     {
+      "platz": 6,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 2,
+      "niederlagen": 1,
+      "koerbe_plus": 26,
+      "koerbe_minus": 21,
+      "differenz": 5,
+      "punkte": 5
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 43,
+      "differenz": -5,
+      "punkte": 4
+     },
+     {
+      "platz": 8,
+      "verein": "SV Friesenhausen I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 40,
+      "koerbe_minus": 56,
+      "differenz": -16,
+      "punkte": 4
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 20,
+      "koerbe_minus": 47,
+      "differenz": -27,
+      "punkte": 0
+     }
+    ],
+    "5": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 47,
+      "koerbe_minus": 16,
+      "differenz": 31,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "SF Waldsachsen I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 52,
+      "koerbe_minus": 52,
+      "differenz": 0,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Schonungen II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 53,
+      "koerbe_minus": 35,
+      "differenz": 18,
+      "punkte": 10
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 59,
+      "koerbe_minus": 60,
+      "differenz": -1,
+      "punkte": 10
+     },
+     {
+      "platz": 5,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 33,
+      "koerbe_minus": 31,
+      "differenz": 2,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 2,
+      "niederlagen": 2,
+      "koerbe_plus": 40,
+      "koerbe_minus": 43,
+      "differenz": -3,
+      "punkte": 8
+     },
+     {
+      "platz": 7,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 3,
+      "niederlagen": 2,
+      "koerbe_plus": 31,
+      "koerbe_minus": 35,
+      "differenz": -4,
+      "punkte": 6
+     },
+     {
+      "platz": 8,
+      "verein": "SV Friesenhausen I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 40,
+      "koerbe_minus": 56,
+      "differenz": -16,
+      "punkte": 4
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 20,
+      "koerbe_minus": 47,
+      "differenz": -27,
+      "punkte": 0
+     }
+    ],
+    "6": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 67,
+      "koerbe_minus": 26,
+      "differenz": 41,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "SF Waldsachsen I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 52,
+      "koerbe_minus": 52,
+      "differenz": 0,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 49,
+      "koerbe_minus": 52,
+      "differenz": -3,
+      "punkte": 12
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Schonungen II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 53,
+      "koerbe_minus": 35,
+      "differenz": 18,
+      "punkte": 10
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 78,
+      "koerbe_minus": 83,
+      "differenz": -5,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 3,
+      "niederlagen": 3,
+      "koerbe_plus": 43,
+      "koerbe_minus": 46,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 7,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 2,
+      "niederlagen": 2,
+      "koerbe_plus": 40,
+      "koerbe_minus": 43,
+      "differenz": -3,
+      "punkte": 8
+     },
+     {
+      "platz": 8,
+      "verein": "SV Friesenhausen I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 40,
+      "koerbe_minus": 56,
+      "differenz": -16,
+      "punkte": 4
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 34,
+      "koerbe_minus": 63,
+      "differenz": -29,
+      "punkte": 3
+     }
+    ],
+    "7": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 8,
+      "siege": 8,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 91,
+      "koerbe_minus": 34,
+      "differenz": 57,
+      "punkte": 24
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Schonungen II",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 72,
+      "koerbe_minus": 48,
+      "differenz": 24,
+      "punkte": 13
+     },
+     {
+      "platz": 3,
+      "verein": "SF Waldsachsen I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 52,
+      "koerbe_minus": 52,
+      "differenz": 0,
+      "punkte": 12
+     },
+     {
+      "platz": 4,
+      "verein": "DJK Hirschfeld I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 49,
+      "koerbe_minus": 52,
+      "differenz": -3,
+      "punkte": 12
+     },
+     {
+      "platz": 5,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 2,
+      "niederlagen": 3,
+      "koerbe_plus": 52,
+      "koerbe_minus": 62,
+      "differenz": -10,
+      "punkte": 11
+     },
+     {
+      "platz": 6,
+      "verein": "TV Königsberg I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 78,
+      "koerbe_minus": 83,
+      "differenz": -5,
+      "punkte": 10
+     },
+     {
+      "platz": 7,
+      "verein": "DJK Dürrfeld I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 3,
+      "niederlagen": 3,
+      "koerbe_plus": 43,
+      "koerbe_minus": 46,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 51,
+      "koerbe_minus": 77,
+      "differenz": -26,
+      "punkte": 6
+     },
+     {
+      "platz": 9,
+      "verein": "SV Friesenhausen I",
+      "spiele": 8,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 6,
+      "koerbe_plus": 50,
+      "koerbe_minus": 84,
+      "differenz": -34,
+      "punkte": 4
+     }
+    ]
+   },
+   "tabellen_spieltag": 7
+  },
+  "2026060024": {
+   "id": "2026060024",
+   "titel": "Bezirksklasse A2 - Jugend 19 - 2026/2027",
+   "quelle": "https://www.korbball-bayern.de/programm/tabellen/2026060024",
+   "spieltage": [
+    {
+     "spieltag": 1,
+     "datum": "2026-10-17",
+     "halle": "TSV Grettstadt",
+     "spiele": [
+      {
+       "nr": 1,
+       "zeit": "15:50",
+       "heim": "TSV Grettstadt I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        7,
+        10
+       ]
+      },
+      {
+       "nr": 2,
+       "zeit": "16:25",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        10,
+        7
+       ]
+      },
+      {
+       "nr": 3,
+       "zeit": "17:00",
+       "heim": "TSV Lendershausen I",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": [
+        10,
+        8
+       ]
+      },
+      {
+       "nr": 4,
+       "zeit": "17:35",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        8,
+        13
+       ]
+      },
+      {
+       "nr": 5,
+       "zeit": "18:10",
+       "heim": "SV Untereuerheim I",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": [
+        3,
+        14
+       ]
+      },
+      {
+       "nr": 6,
+       "zeit": "18:45",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        7,
+        10
+       ]
+      },
+      {
+       "nr": 7,
+       "zeit": "19:20",
+       "heim": "TSV Lendershausen I",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": [
+        10,
+        11
+       ]
+      },
+      {
+       "nr": 8,
+       "zeit": "19:55",
+       "heim": "SV Untereuerheim I",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        9,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 2,
+     "datum": "2026-11-15",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 9,
+       "zeit": "12:20",
+       "heim": "TSV Lendershausen I",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": [
+        9,
+        3
+       ]
+      },
+      {
+       "nr": 10,
+       "zeit": "12:55",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": [
+        9,
+        2
+       ]
+      },
+      {
+       "nr": 11,
+       "zeit": "13:30",
+       "heim": "TSV Lendershausen I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        9,
+        11
+       ]
+      },
+      {
+       "nr": 12,
+       "zeit": "14:05",
+       "heim": "SV Untereuerheim I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        8,
+        4
+       ]
+      },
+      {
+       "nr": 13,
+       "zeit": "14:40",
+       "heim": "TSV Grettstadt I",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": [
+        7,
+        7
+       ]
+      },
+      {
+       "nr": 14,
+       "zeit": "15:15",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        10,
+        9
+       ]
+      },
+      {
+       "nr": 15,
+       "zeit": "15:50",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        7,
+        18
+       ]
+      },
+      {
+       "nr": 16,
+       "zeit": "16:25",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        8,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 3,
+     "datum": "2026-11-29",
+     "halle": "TG Schweinfurt 1848",
+     "spiele": [
+      {
+       "nr": 17,
+       "zeit": "12:20",
+       "heim": "TSV Lendershausen I",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": [
+        8,
+        6
+       ]
+      },
+      {
+       "nr": 18,
+       "zeit": "12:55",
+       "heim": "SV Untereuerheim I",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": [
+        4,
+        7
+       ]
+      },
+      {
+       "nr": 19,
+       "zeit": "13:30",
+       "heim": "TSV Lendershausen I",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        7,
+        3
+       ]
+      },
+      {
+       "nr": 20,
+       "zeit": "14:05",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": [
+        6,
+        5
+       ]
+      },
+      {
+       "nr": 21,
+       "zeit": "14:40",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        9,
+        12
+       ]
+      },
+      {
+       "nr": 22,
+       "zeit": "15:15",
+       "heim": "TSV Grettstadt I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        7,
+        5
+       ]
+      },
+      {
+       "nr": 23,
+       "zeit": "15:50",
+       "heim": "TSV Schonungen II",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        8,
+        6
+       ]
+      },
+      {
+       "nr": 24,
+       "zeit": "16:25",
+       "heim": "TV Königsberg I",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": [
+        7,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 4,
+     "datum": "2026-12-19",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 25,
+       "zeit": "15:50",
+       "heim": "TSV Grettstadt I",
+       "gast": "TSV Maßbach I",
+       "ergebnis": [
+        2,
+        9
+       ]
+      },
+      {
+       "nr": 26,
+       "zeit": "16:25",
+       "heim": "TSV Lendershausen I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        7,
+        5
+       ]
+      },
+      {
+       "nr": 27,
+       "zeit": "17:00",
+       "heim": "TSV Grettstadt I",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": [
+        10,
+        8
+       ]
+      },
+      {
+       "nr": 28,
+       "zeit": "17:35",
+       "heim": "TSV Maßbach I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        6,
+        13
+       ]
+      },
+      {
+       "nr": 29,
+       "zeit": "18:10",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": [
+        12,
+        5
+       ]
+      },
+      {
+       "nr": 30,
+       "zeit": "18:45",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        8,
+        10
+       ]
+      },
+      {
+       "nr": 31,
+       "zeit": "19:20",
+       "heim": "SV Untereuerheim I",
+       "gast": "TSV Schonungen II",
+       "ergebnis": [
+        7,
+        9
+       ]
+      },
+      {
+       "nr": 32,
+       "zeit": "19:55",
+       "heim": "TG Schweinfurt 1848 I",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": [
+        10,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 5,
+     "datum": "2027-01-24",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 33,
+       "zeit": "13:15",
+       "heim": "TV Königsberg I",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 34,
+       "zeit": "13:50",
+       "heim": "TSV Schonungen II",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 35,
+       "zeit": "14:25",
+       "heim": "SV Untereuerheim I",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": null
+      },
+      {
+       "nr": 36,
+       "zeit": "15:00",
+       "heim": "TSV Schonungen II",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 37,
+       "zeit": "15:35",
+       "heim": "TSV Maßbach I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 38,
+       "zeit": "16:10",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 39,
+       "zeit": "16:45",
+       "heim": "TSV Maßbach I",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": null
+      },
+      {
+       "nr": 40,
+       "zeit": "17:20",
+       "heim": "TSV Grettstadt I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 6,
+     "datum": "2027-02-21",
+     "halle": "TSV Grettstadt",
+     "spiele": [
+      {
+       "nr": 41,
+       "zeit": "14:15",
+       "heim": "TV Königsberg I",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": null
+      },
+      {
+       "nr": 42,
+       "zeit": "14:50",
+       "heim": "TSV Maßbach I",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 43,
+       "zeit": "15:25",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 44,
+       "zeit": "16:00",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": null
+      },
+      {
+       "nr": 45,
+       "zeit": "16:35",
+       "heim": "TSV Schonungen II",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 46,
+       "zeit": "17:10",
+       "heim": "TSV Maßbach I",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 47,
+       "zeit": "17:45",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 48,
+       "zeit": "18:20",
+       "heim": "TSV Schonungen II",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 7,
+     "datum": "2027-02-28",
+     "halle": "TG Schweinfurt 1848",
+     "spiele": [
+      {
+       "nr": 49,
+       "zeit": "10:00",
+       "heim": "TSV Maßbach I",
+       "gast": "DJK Oberschwarzach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 50,
+       "zeit": "10:35",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Grettstadt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 51,
+       "zeit": "11:10",
+       "heim": "DJK Oberschwarzach I",
+       "gast": "SV Untereuerheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 52,
+       "zeit": "11:45",
+       "heim": "TSV Maßbach I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 53,
+       "zeit": "12:20",
+       "heim": "TSV Schonungen II",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 54,
+       "zeit": "12:55",
+       "heim": "TSV Grettstadt I",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": null
+      },
+      {
+       "nr": 55,
+       "zeit": "13:30",
+       "heim": "SV Untereuerheim I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 56,
+       "zeit": "14:05",
+       "heim": "TSV Schonungen II",
+       "gast": "TG Schweinfurt 1848 I",
+       "ergebnis": null
+      }
+     ]
+    }
+   ],
+   "tabellen": {
+    "1": [
+     {
+      "platz": 1,
+      "verein": "DJK Oberschwarzach I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 25,
+      "koerbe_minus": 13,
+      "differenz": 12,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Maßbach I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 25,
+      "koerbe_minus": 16,
+      "differenz": 9,
+      "punkte": 6
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Schonungen II",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 23,
+      "koerbe_minus": 15,
+      "differenz": 8,
+      "punkte": 6
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Lendershausen I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 20,
+      "koerbe_minus": 19,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "TG Schweinfurt 1848 I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 18,
+      "koerbe_minus": 20,
+      "differenz": -2,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Grettstadt I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 15,
+      "koerbe_minus": 20,
+      "differenz": -5,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 14,
+      "koerbe_minus": 20,
+      "differenz": -6,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "SV Untereuerheim I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 12,
+      "koerbe_minus": 29,
+      "differenz": -17,
+      "punkte": 0
+     }
+    ],
+    "2": [
+     {
+      "platz": 1,
+      "verein": "TSV Schonungen II",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 52,
+      "koerbe_minus": 31,
+      "differenz": 21,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Maßbach I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 44,
+      "koerbe_minus": 34,
+      "differenz": 10,
+      "punkte": 9
+     },
+     {
+      "platz": 3,
+      "verein": "TG Schweinfurt 1848 I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 37,
+      "koerbe_minus": 31,
+      "differenz": 6,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "DJK Oberschwarzach I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 40,
+      "koerbe_minus": 30,
+      "differenz": 10,
+      "punkte": 7
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Lendershausen I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 33,
+      "differenz": 5,
+      "punkte": 6
+     },
+     {
+      "platz": 6,
+      "verein": "SV Untereuerheim I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 23,
+      "koerbe_minus": 42,
+      "differenz": -19,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "TSV Grettstadt I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 24,
+      "koerbe_minus": 36,
+      "differenz": -12,
+      "punkte": 1
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 25,
+      "koerbe_minus": 46,
+      "differenz": -21,
+      "punkte": 0
+     }
+    ],
+    "3": [
+     {
+      "platz": 1,
+      "verein": "TSV Schonungen II",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 72,
+      "koerbe_minus": 46,
+      "differenz": 26,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Lendershausen I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 53,
+      "koerbe_minus": 42,
+      "differenz": 11,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "TG Schweinfurt 1848 I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 49,
+      "koerbe_minus": 44,
+      "differenz": 5,
+      "punkte": 12
+     },
+     {
+      "platz": 4,
+      "verein": "DJK Oberschwarzach I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 69,
+      "koerbe_minus": 49,
+      "differenz": 20,
+      "punkte": 10
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Maßbach I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 53,
+      "koerbe_minus": 49,
+      "differenz": 4,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Grettstadt I",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 38,
+      "koerbe_minus": 45,
+      "differenz": -7,
+      "punkte": 7
+     },
+     {
+      "platz": 7,
+      "verein": "SV Untereuerheim I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 32,
+      "koerbe_minus": 55,
+      "differenz": -23,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 37,
+      "koerbe_minus": 73,
+      "differenz": -36,
+      "punkte": 0
+     }
+    ],
+    "4": [
+     {
+      "platz": 1,
+      "verein": "TSV Schonungen II",
+      "spiele": 8,
+      "siege": 8,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 94,
+      "koerbe_minus": 59,
+      "differenz": 35,
+      "punkte": 24
+     },
+     {
+      "platz": 2,
+      "verein": "TG Schweinfurt 1848 I",
+      "spiele": 8,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 71,
+      "koerbe_minus": 55,
+      "differenz": 16,
+      "punkte": 18
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Lendershausen I",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 65,
+      "koerbe_minus": 59,
+      "differenz": 6,
+      "punkte": 15
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Maßbach I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 68,
+      "koerbe_minus": 64,
+      "differenz": 4,
+      "punkte": 12
+     },
+     {
+      "platz": 5,
+      "verein": "DJK Oberschwarzach I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 83,
+      "koerbe_minus": 69,
+      "differenz": 14,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Grettstadt I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 50,
+      "koerbe_minus": 62,
+      "differenz": -12,
+      "punkte": 10
+     },
+     {
+      "platz": 7,
+      "verein": "SV Untereuerheim I",
+      "spiele": 8,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 7,
+      "koerbe_plus": 47,
+      "koerbe_minus": 74,
+      "differenz": -27,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg I",
+      "spiele": 8,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 7,
+      "koerbe_plus": 52,
+      "koerbe_minus": 88,
+      "differenz": -36,
+      "punkte": 3
+     }
+    ]
+   },
+   "tabellen_spieltag": 4
+  },
+  "2026050033": {
+   "id": "2026050033",
+   "titel": "Bezirksklasse A1 - Jugend 15 - 2026/2027",
+   "quelle": "https://www.korbball-bayern.de/programm/tabellen/2026050033",
+   "spieltage": [
+    {
+     "spieltag": 1,
+     "datum": "2026-09-26",
+     "halle": "Alexander-von-Humboldt Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 1,
+       "zeit": "11:30",
+       "heim": "SV Löffelsterz I",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": [
+        5,
+        8
+       ]
+      },
+      {
+       "nr": 2,
+       "zeit": "11:55",
+       "heim": "TSC Zeuzleben I",
+       "gast": "TSV Werneck I",
+       "ergebnis": [
+        5,
+        3
+       ]
+      },
+      {
+       "nr": 3,
+       "zeit": "12:20",
+       "heim": "SV Löffelsterz I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        9,
+        6
+       ]
+      },
+      {
+       "nr": 4,
+       "zeit": "12:45",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": [
+        2,
+        4
+       ]
+      },
+      {
+       "nr": 5,
+       "zeit": "13:10",
+       "heim": "TSV Werneck I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        8,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 2,
+     "datum": "2026-10-11",
+     "halle": "SC Hesselbach",
+     "spiele": [
+      {
+       "nr": 6,
+       "zeit": "10:00",
+       "heim": "HSV Birnfeld I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": [
+        4,
+        6
+       ]
+      },
+      {
+       "nr": 7,
+       "zeit": "10:25",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        7,
+        6
+       ]
+      },
+      {
+       "nr": 8,
+       "zeit": "10:50",
+       "heim": "SV Löffelsterz I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": [
+        5,
+        6
+       ]
+      },
+      {
+       "nr": 9,
+       "zeit": "11:15",
+       "heim": "TSV Ettleben II",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        3,
+        4
+       ]
+      },
+      {
+       "nr": 10,
+       "zeit": "11:40",
+       "heim": "SV Löffelsterz I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        6,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 3,
+     "datum": "2026-10-17",
+     "halle": "Paul-Maar-Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 11,
+       "zeit": "15:15",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "TSV Werneck I",
+       "ergebnis": [
+        15,
+        0
+       ]
+      },
+      {
+       "nr": 12,
+       "zeit": "15:40",
+       "heim": "TSC Zeuzleben I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        7,
+        5
+       ]
+      },
+      {
+       "nr": 13,
+       "zeit": "16:05",
+       "heim": "TSV Werneck I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": [
+        0,
+        15
+       ]
+      },
+      {
+       "nr": 14,
+       "zeit": "16:30",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        3,
+        6
+       ]
+      },
+      {
+       "nr": 15,
+       "zeit": "16:55",
+       "heim": "TSC Zeuzleben I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": [
+        7,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 4,
+     "datum": "2026-11-15",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 16,
+       "zeit": "10:00",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        3,
+        0
+       ]
+      },
+      {
+       "nr": 17,
+       "zeit": "10:25",
+       "heim": "SV Löffelsterz I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": [
+        4,
+        7
+       ]
+      },
+      {
+       "nr": 18,
+       "zeit": "10:50",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        7,
+        2
+       ]
+      },
+      {
+       "nr": 19,
+       "zeit": "11:15",
+       "heim": "SV Löffelsterz I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        8,
+        5
+       ]
+      },
+      {
+       "nr": 20,
+       "zeit": "11:40",
+       "heim": "TSV Ettleben II",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        3,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 5,
+     "datum": "2026-11-21",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 21,
+       "zeit": "17:25",
+       "heim": "TSC Zeuzleben I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": [
+        9,
+        8
+       ]
+      },
+      {
+       "nr": 22,
+       "zeit": "17:50",
+       "heim": "TV Königsberg I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": [
+        8,
+        6
+       ]
+      },
+      {
+       "nr": 23,
+       "zeit": "18:15",
+       "heim": "TSC Zeuzleben I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        8,
+        5
+       ]
+      },
+      {
+       "nr": 24,
+       "zeit": "18:40",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": [
+        9,
+        7
+       ]
+      },
+      {
+       "nr": 25,
+       "zeit": "19:05",
+       "heim": "HSV Birnfeld I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        9,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 6,
+     "datum": "2026-11-29",
+     "halle": "SC Hesselbach",
+     "spiele": [
+      {
+       "nr": 26,
+       "zeit": "10:00",
+       "heim": "TSV Werneck I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        5,
+        3
+       ]
+      },
+      {
+       "nr": 27,
+       "zeit": "10:25",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": [
+        5,
+        5
+       ]
+      },
+      {
+       "nr": 28,
+       "zeit": "10:50",
+       "heim": "TSV Werneck I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": [
+        3,
+        0
+       ]
+      },
+      {
+       "nr": 29,
+       "zeit": "11:15",
+       "heim": "HSV Birnfeld I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        2,
+        5
+       ]
+      },
+      {
+       "nr": 30,
+       "zeit": "11:40",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": [
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 7,
+     "datum": "2026-12-05",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 31,
+       "zeit": "13:00",
+       "heim": "SV Löffelsterz I",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": [
+        2,
+        7
+       ]
+      },
+      {
+       "nr": 32,
+       "zeit": "13:25",
+       "heim": "TV Königsberg I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        4,
+        3
+       ]
+      },
+      {
+       "nr": 33,
+       "zeit": "13:50",
+       "heim": "SV Löffelsterz I",
+       "gast": "TSV Werneck I",
+       "ergebnis": [
+        4,
+        7
+       ]
+      },
+      {
+       "nr": 34,
+       "zeit": "14:15",
+       "heim": "TSC Zeuzleben I",
+       "gast": "SC Hesselbach I",
+       "ergebnis": [
+        9,
+        4
+       ]
+      },
+      {
+       "nr": 35,
+       "zeit": "14:40",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Werneck I",
+       "ergebnis": [
+        3,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 8,
+     "datum": "2026-12-19",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 36,
+       "zeit": "13:30",
+       "heim": "TSV Werneck I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        6,
+        2
+       ]
+      },
+      {
+       "nr": 37,
+       "zeit": "13:55",
+       "heim": "1. FC Kleinsteinach I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        5,
+        5
+       ]
+      },
+      {
+       "nr": 38,
+       "zeit": "14:20",
+       "heim": "TV Königsberg I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": [
+        6,
+        3
+       ]
+      },
+      {
+       "nr": 39,
+       "zeit": "14:45",
+       "heim": "TSV Werneck I",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": [
+        5,
+        3
+       ]
+      },
+      {
+       "nr": 40,
+       "zeit": "15:10",
+       "heim": "TV Königsberg I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        9,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 9,
+     "datum": "2027-01-10",
+     "halle": "Friedenschule Schweinfurt",
+     "spiele": [
+      {
+       "nr": 41,
+       "zeit": "12:20",
+       "heim": "TSV Ettleben II",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 42,
+       "zeit": "12:45",
+       "heim": "SC Hesselbach I",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": null
+      },
+      {
+       "nr": 43,
+       "zeit": "13:10",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "TSV Ettleben II",
+       "ergebnis": null
+      },
+      {
+       "nr": 44,
+       "zeit": "13:35",
+       "heim": "HSV Birnfeld I",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": null
+      },
+      {
+       "nr": 45,
+       "zeit": "14:00",
+       "heim": "SC Hesselbach I",
+       "gast": "TG Schweinfurt 1848 II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 10,
+     "datum": "2027-01-16",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 46,
+       "zeit": "15:45",
+       "heim": "TSV Werneck I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 47,
+       "zeit": "16:10",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 48,
+       "zeit": "16:35",
+       "heim": "TSV Ettleben II",
+       "gast": "TSV Werneck I",
+       "ergebnis": null
+      },
+      {
+       "nr": 49,
+       "zeit": "17:00",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 50,
+       "zeit": "17:25",
+       "heim": "TSV Ettleben II",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 11,
+     "datum": "2027-02-14",
+     "halle": "Paul-Maar-Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 51,
+       "zeit": "10:00",
+       "heim": "HSV Birnfeld I",
+       "gast": "TSV Werneck I",
+       "ergebnis": null
+      },
+      {
+       "nr": 52,
+       "zeit": "10:25",
+       "heim": "TV Königsberg I",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": null
+      },
+      {
+       "nr": 53,
+       "zeit": "10:50",
+       "heim": "SC Hesselbach I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 54,
+       "zeit": "11:15",
+       "heim": "TSV Werneck I",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": null
+      },
+      {
+       "nr": 55,
+       "zeit": "11:40",
+       "heim": "SC Hesselbach I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 12,
+     "datum": "2027-02-28",
+     "halle": "TG Schweinfurt 1848",
+     "spiele": [
+      {
+       "nr": 56,
+       "zeit": "15:00",
+       "heim": "TSC Zeuzleben I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 57,
+       "zeit": "15:25",
+       "heim": "TSV Ettleben II",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 58,
+       "zeit": "15:50",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": null
+      },
+      {
+       "nr": 59,
+       "zeit": "16:15",
+       "heim": "TSV Ettleben II",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 60,
+       "zeit": "16:40",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 13,
+     "datum": "2027-03-13",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 61,
+       "zeit": "15:15",
+       "heim": "SC Hesselbach I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 62,
+       "zeit": "15:40",
+       "heim": "HSV Birnfeld I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 63,
+       "zeit": "16:05",
+       "heim": "SC Hesselbach I",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 64,
+       "zeit": "16:30",
+       "heim": "HSV Birnfeld I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 65,
+       "zeit": "16:55",
+       "heim": "TV Königsberg I",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 14,
+     "datum": "2027-03-06",
+     "halle": "TG Schweinfurt 1848",
+     "spiele": [
+      {
+       "nr": 66,
+       "zeit": "11:30",
+       "heim": "SC Hesselbach I",
+       "gast": "TSV Ettleben II",
+       "ergebnis": null
+      },
+      {
+       "nr": 67,
+       "zeit": "11:55",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 68,
+       "zeit": "12:20",
+       "heim": "TSV Ettleben II",
+       "gast": "TSC Zeuzleben I",
+       "ergebnis": null
+      },
+      {
+       "nr": 69,
+       "zeit": "12:45",
+       "heim": "SC Hesselbach I",
+       "gast": "TSV Werneck I",
+       "ergebnis": null
+      },
+      {
+       "nr": 70,
+       "zeit": "13:10",
+       "heim": "HSV Birnfeld I",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": null
+      },
+      {
+       "nr": 71,
+       "zeit": "13:35",
+       "heim": "TG Schweinfurt 1848 II",
+       "gast": "TSV Werneck I",
+       "ergebnis": null
+      },
+      {
+       "nr": 72,
+       "zeit": "14:00",
+       "heim": "TSC Zeuzleben I",
+       "gast": "1. FC Kleinsteinach I",
+       "ergebnis": null
+      }
+     ]
+    }
+   ],
+   "tabellen": {
+    "1": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 9,
+      "koerbe_minus": 5,
+      "differenz": 4,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Werneck I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 11,
+      "koerbe_minus": 8,
+      "differenz": 3,
+      "punkte": 3
+     },
+     {
+      "platz": 3,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 10,
+      "koerbe_minus": 9,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 4,
+      "verein": "SV Löffelsterz I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 14,
+      "koerbe_minus": 14,
+      "differenz": 0,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "HSV Birnfeld I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Ettleben II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 9,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 17,
+      "differenz": -8,
+      "punkte": 0
+     }
+    ],
+    "2": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 9,
+      "koerbe_minus": 5,
+      "differenz": 4,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "SV Löffelsterz I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 25,
+      "koerbe_minus": 23,
+      "differenz": 2,
+      "punkte": 6
+     },
+     {
+      "platz": 3,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 11,
+      "koerbe_minus": 9,
+      "differenz": 2,
+      "punkte": 6
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Werneck I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 11,
+      "koerbe_minus": 8,
+      "differenz": 3,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 10,
+      "koerbe_minus": 9,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Ettleben II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 9,
+      "koerbe_minus": 8,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "HSV Birnfeld I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 10,
+      "koerbe_minus": 11,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 13,
+      "differenz": -4,
+      "punkte": 0
+     },
+     {
+      "platz": 9,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 17,
+      "differenz": -8,
+      "punkte": 0
+     }
+    ],
+    "3": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 23,
+      "koerbe_minus": 12,
+      "differenz": 11,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 28,
+      "koerbe_minus": 15,
+      "differenz": 13,
+      "punkte": 6
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 27,
+      "koerbe_minus": 18,
+      "differenz": 9,
+      "punkte": 6
+     },
+     {
+      "platz": 4,
+      "verein": "SV Löffelsterz I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 25,
+      "koerbe_minus": 23,
+      "differenz": 2,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 11,
+      "koerbe_minus": 9,
+      "differenz": 2,
+      "punkte": 6
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Ettleben II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 9,
+      "koerbe_minus": 8,
+      "differenz": 1,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 20,
+      "koerbe_minus": 27,
+      "differenz": -7,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Werneck I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 11,
+      "koerbe_minus": 38,
+      "differenz": -27,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 13,
+      "differenz": -4,
+      "punkte": 0
+     }
+    ],
+    "4": [
+     {
+      "platz": 1,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 17,
+      "differenz": 21,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 23,
+      "koerbe_minus": 12,
+      "differenz": 11,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "SV Löffelsterz I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 37,
+      "koerbe_minus": 35,
+      "differenz": 2,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "HSV Birnfeld I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 27,
+      "koerbe_minus": 18,
+      "differenz": 9,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Ettleben II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 19,
+      "koerbe_minus": 17,
+      "differenz": 2,
+      "punkte": 6
+     },
+     {
+      "platz": 6,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 16,
+      "koerbe_minus": 20,
+      "differenz": -4,
+      "punkte": 6
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 20,
+      "koerbe_minus": 27,
+      "differenz": -7,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 16,
+      "koerbe_minus": 23,
+      "differenz": -7,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "TSV Werneck I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 11,
+      "koerbe_minus": 38,
+      "differenz": -27,
+      "punkte": 3
+     }
+    ],
+    "5": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 40,
+      "koerbe_minus": 25,
+      "differenz": 15,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 17,
+      "differenz": 21,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 42,
+      "koerbe_minus": 30,
+      "differenz": 12,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "SV Löffelsterz I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 37,
+      "koerbe_minus": 35,
+      "differenz": 2,
+      "punkte": 9
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 37,
+      "koerbe_minus": 40,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Ettleben II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 34,
+      "koerbe_minus": 35,
+      "differenz": -1,
+      "punkte": 6
+     },
+     {
+      "platz": 7,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 25,
+      "koerbe_minus": 37,
+      "differenz": -12,
+      "punkte": 6
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 16,
+      "koerbe_minus": 23,
+      "differenz": -7,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "TSV Werneck I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 11,
+      "koerbe_minus": 38,
+      "differenz": -27,
+      "punkte": 3
+     }
+    ],
+    "6": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 40,
+      "koerbe_minus": 25,
+      "differenz": 15,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 47,
+      "koerbe_minus": 27,
+      "differenz": 20,
+      "punkte": 13
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 49,
+      "koerbe_minus": 40,
+      "differenz": 9,
+      "punkte": 10
+     },
+     {
+      "platz": 4,
+      "verein": "SV Löffelsterz I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 37,
+      "koerbe_minus": 35,
+      "differenz": 2,
+      "punkte": 9
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 37,
+      "koerbe_minus": 40,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Ettleben II",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 39,
+      "koerbe_minus": 42,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 7,
+      "verein": "TSV Werneck I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 19,
+      "koerbe_minus": 41,
+      "differenz": -22,
+      "punkte": 9
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 24,
+      "koerbe_minus": 30,
+      "differenz": -6,
+      "punkte": 6
+     },
+     {
+      "platz": 9,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 25,
+      "koerbe_minus": 37,
+      "differenz": -12,
+      "punkte": 6
+     }
+    ],
+    "7": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 8,
+      "siege": 8,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 56,
+      "koerbe_minus": 31,
+      "differenz": 25,
+      "punkte": 24
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Werneck I",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 37,
+      "koerbe_minus": 48,
+      "differenz": -11,
+      "punkte": 15
+     },
+     {
+      "platz": 3,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 47,
+      "koerbe_minus": 27,
+      "differenz": 20,
+      "punkte": 13
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 44,
+      "koerbe_minus": 54,
+      "differenz": -10,
+      "punkte": 12
+     },
+     {
+      "platz": 5,
+      "verein": "HSV Birnfeld I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 49,
+      "koerbe_minus": 40,
+      "differenz": 9,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "TSV Ettleben II",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 39,
+      "koerbe_minus": 42,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 7,
+      "verein": "SV Löffelsterz I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 43,
+      "koerbe_minus": 49,
+      "differenz": -6,
+      "punkte": 9
+     },
+     {
+      "platz": 8,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 25,
+      "koerbe_minus": 37,
+      "differenz": -12,
+      "punkte": 6
+     },
+     {
+      "platz": 9,
+      "verein": "SC Hesselbach I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 31,
+      "koerbe_minus": 43,
+      "differenz": -12,
+      "punkte": 6
+     }
+    ],
+    "8": [
+     {
+      "platz": 1,
+      "verein": "TSC Zeuzleben I",
+      "spiele": 8,
+      "siege": 8,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 56,
+      "koerbe_minus": 31,
+      "differenz": 25,
+      "punkte": 24
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Werneck I",
+      "spiele": 10,
+      "siege": 7,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 48,
+      "koerbe_minus": 53,
+      "differenz": -5,
+      "punkte": 21
+     },
+     {
+      "platz": 3,
+      "verein": "TV Königsberg I",
+      "spiele": 10,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 59,
+      "koerbe_minus": 61,
+      "differenz": -2,
+      "punkte": 18
+     },
+     {
+      "platz": 4,
+      "verein": "1. FC Kleinsteinach I",
+      "spiele": 10,
+      "siege": 4,
+      "unentschieden": 2,
+      "niederlagen": 4,
+      "koerbe_plus": 55,
+      "koerbe_minus": 37,
+      "differenz": 18,
+      "punkte": 14
+     },
+     {
+      "platz": 5,
+      "verein": "HSV Birnfeld I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 49,
+      "koerbe_minus": 40,
+      "differenz": 9,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "SV Löffelsterz I",
+      "spiele": 10,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 6,
+      "koerbe_plus": 52,
+      "koerbe_minus": 63,
+      "differenz": -11,
+      "punkte": 10
+     },
+     {
+      "platz": 7,
+      "verein": "TSV Ettleben II",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 39,
+      "koerbe_minus": 42,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 8,
+      "verein": "SC Hesselbach I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 31,
+      "koerbe_minus": 43,
+      "differenz": -12,
+      "punkte": 6
+     },
+     {
+      "platz": 9,
+      "verein": "TG Schweinfurt 1848 II",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 30,
+      "koerbe_minus": 49,
+      "differenz": -19,
+      "punkte": 6
+     }
+    ]
+   },
+   "tabellen_spieltag": 8
+  },
+  "2026050036": {
+   "id": "2026050036",
+   "titel": "Bezirksklasse B2 - Jugend 15 - 2026/2027",
+   "quelle": "https://www.korbball-bayern.de/programm/tabellen/2026050036",
+   "spieltage": [
+    {
+     "spieltag": 1,
+     "datum": "2026-10-04",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 1,
+       "zeit": "12:20",
+       "heim": "SV Rügheim I",
+       "gast": "SV Rügheim II",
+       "ergebnis": [
+        6,
+        4
+       ]
+      },
+      {
+       "nr": 2,
+       "zeit": "12:45",
+       "heim": "SV Schweinshaupten I",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": [
+        1,
+        7
+       ]
+      },
+      {
+       "nr": 3,
+       "zeit": "13:10",
+       "heim": "SV Rügheim I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": [
+        8,
+        3
+       ]
+      },
+      {
+       "nr": 4,
+       "zeit": "13:35",
+       "heim": "SV Rügheim II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": [
+        10,
+        1
+       ]
+      },
+      {
+       "nr": 5,
+       "zeit": "14:00",
+       "heim": "DJK Schweinfurt I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": [
+        5,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 2,
+     "datum": "2026-10-18",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 6,
+       "zeit": "12:20",
+       "heim": "SV Rügheim II",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": [
+        9,
+        8
+       ]
+      },
+      {
+       "nr": 7,
+       "zeit": "12:45",
+       "heim": "SV Schweinshaupten I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": [
+        3,
+        7
+       ]
+      },
+      {
+       "nr": 8,
+       "zeit": "13:10",
+       "heim": "DJK Schweinfurt I",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": [
+        2,
+        6
+       ]
+      },
+      {
+       "nr": 9,
+       "zeit": "13:35",
+       "heim": "SV Rügheim II",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": [
+        8,
+        2
+       ]
+      },
+      {
+       "nr": 10,
+       "zeit": "14:00",
+       "heim": "SV Schweinshaupten I",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": [
+        3,
+        13
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 3,
+     "datum": "2026-10-24",
+     "halle": "Dreiberg-Schule Knetzgau",
+     "spiele": [
+      {
+       "nr": 11,
+       "zeit": "15:15",
+       "heim": "Spvgg Hambach II",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        5,
+        2
+       ]
+      },
+      {
+       "nr": 12,
+       "zeit": "15:40",
+       "heim": "SV Löffelsterz II",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        0,
+        15
+       ]
+      },
+      {
+       "nr": 13,
+       "zeit": "16:05",
+       "heim": "SV Rügheim I",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": [
+        4,
+        2
+       ]
+      },
+      {
+       "nr": 14,
+       "zeit": "16:30",
+       "heim": "TV Königsberg II",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        15,
+        0
+       ]
+      },
+      {
+       "nr": 15,
+       "zeit": "16:55",
+       "heim": "SV Rügheim I",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        9,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 4,
+     "datum": "2026-11-14",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 16,
+       "zeit": "16:35",
+       "heim": "SV Rügheim II",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        2,
+        5
+       ]
+      },
+      {
+       "nr": 17,
+       "zeit": "17:00",
+       "heim": "SV Rügheim I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        12,
+        3
+       ]
+      },
+      {
+       "nr": 18,
+       "zeit": "17:25",
+       "heim": "SV Rügheim II",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        4,
+        0
+       ]
+      },
+      {
+       "nr": 19,
+       "zeit": "17:50",
+       "heim": "SV Rügheim I",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        9,
+        5
+       ]
+      },
+      {
+       "nr": 20,
+       "zeit": "18:15",
+       "heim": "TV Königsberg II",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        11,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 5,
+     "datum": "2026-11-21",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 21,
+       "zeit": "15:05",
+       "heim": "SV Schweinshaupten I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        0,
+        8
+       ]
+      },
+      {
+       "nr": 22,
+       "zeit": "15:30",
+       "heim": "TSV Lendershausen II",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": [
+        1,
+        4
+       ]
+      },
+      {
+       "nr": 23,
+       "zeit": "15:55",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        0,
+        12
+       ]
+      },
+      {
+       "nr": 24,
+       "zeit": "16:20",
+       "heim": "TSV Lendershausen II",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        8,
+        3
+       ]
+      },
+      {
+       "nr": 25,
+       "zeit": "16:45",
+       "heim": "Spvgg Hambach II",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        7,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 6,
+     "datum": "2026-11-28",
+     "halle": "DJK Schweinfurt",
+     "spiele": [
+      {
+       "nr": 26,
+       "zeit": "15:15",
+       "heim": "SV Rügheim I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": [
+        12,
+        1
+       ]
+      },
+      {
+       "nr": 27,
+       "zeit": "15:40",
+       "heim": "TSV Lendershausen II",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        5,
+        1
+       ]
+      },
+      {
+       "nr": 28,
+       "zeit": "16:05",
+       "heim": "SV Rügheim I",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": [
+        4,
+        2
+       ]
+      },
+      {
+       "nr": 29,
+       "zeit": "16:30",
+       "heim": "SV Schweinshaupten I",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        0,
+        7
+       ]
+      },
+      {
+       "nr": 30,
+       "zeit": "16:55",
+       "heim": "TSV Lendershausen II",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": [
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 7,
+     "datum": "2026-12-06",
+     "halle": "Marienbachzentrum Dittelbrunn",
+     "spiele": [
+      {
+       "nr": 31,
+       "zeit": "10:00",
+       "heim": "DJK Schweinfurt I",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        4,
+        8
+       ]
+      },
+      {
+       "nr": 32,
+       "zeit": "10:25",
+       "heim": "SV Rügheim II",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": [
+        1,
+        7
+       ]
+      },
+      {
+       "nr": 33,
+       "zeit": "10:50",
+       "heim": "DJK Schweinfurt I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        1,
+        7
+       ]
+      },
+      {
+       "nr": 34,
+       "zeit": "11:15",
+       "heim": "Spvgg Hambach II",
+       "gast": "TV Haßfurt II",
+       "ergebnis": [
+        7,
+        3
+       ]
+      },
+      {
+       "nr": 35,
+       "zeit": "11:40",
+       "heim": "SV Rügheim II",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        4,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 8,
+     "datum": "2026-12-12",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 36,
+       "zeit": "15:15",
+       "heim": "DJK Schweinfurt I",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        3,
+        7
+       ]
+      },
+      {
+       "nr": 37,
+       "zeit": "15:40",
+       "heim": "SV Rügheim II",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        0,
+        15
+       ]
+      },
+      {
+       "nr": 38,
+       "zeit": "16:05",
+       "heim": "TSV Lendershausen II",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": [
+        5,
+        4
+       ]
+      },
+      {
+       "nr": 39,
+       "zeit": "16:30",
+       "heim": "DJK Schweinfurt I",
+       "gast": "SV Rügheim II",
+       "ergebnis": [
+        15,
+        0
+       ]
+      },
+      {
+       "nr": 40,
+       "zeit": "16:55",
+       "heim": "TSV Lendershausen II",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        3,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 9,
+     "datum": "2027-01-10",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 41,
+       "zeit": "12:20",
+       "heim": "TV Königsberg II",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": null
+      },
+      {
+       "nr": 42,
+       "zeit": "12:45",
+       "heim": "TV Haßfurt II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 43,
+       "zeit": "13:10",
+       "heim": "SV Löffelsterz II",
+       "gast": "TV Königsberg II",
+       "ergebnis": null
+      },
+      {
+       "nr": 44,
+       "zeit": "13:35",
+       "heim": "Spvgg Hambach II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 45,
+       "zeit": "14:00",
+       "heim": "TV Haßfurt II",
+       "gast": "SV Löffelsterz II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 10,
+     "datum": "2027-01-16",
+     "halle": "DJK Schweinfurt",
+     "spiele": [
+      {
+       "nr": 46,
+       "zeit": "15:15",
+       "heim": "DJK Schweinfurt I",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 47,
+       "zeit": "15:40",
+       "heim": "SV Löffelsterz II",
+       "gast": "SV Rügheim II",
+       "ergebnis": null
+      },
+      {
+       "nr": 48,
+       "zeit": "16:05",
+       "heim": "TV Königsberg II",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 49,
+       "zeit": "16:30",
+       "heim": "SV Löffelsterz II",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 50,
+       "zeit": "16:55",
+       "heim": "TV Königsberg II",
+       "gast": "SV Rügheim II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 11,
+     "datum": "2027-02-20",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 51,
+       "zeit": "14:30",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 52,
+       "zeit": "14:55",
+       "heim": "TV Königsberg II",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 53,
+       "zeit": "15:20",
+       "heim": "SV Löffelsterz II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 54,
+       "zeit": "15:45",
+       "heim": "TV Königsberg II",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 55,
+       "zeit": "16:10",
+       "heim": "SV Löffelsterz II",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 12,
+     "datum": "2027-02-27",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 56,
+       "zeit": "15:15",
+       "heim": "Spvgg Hambach II",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 57,
+       "zeit": "15:40",
+       "heim": "TSV Lendershausen II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 58,
+       "zeit": "16:05",
+       "heim": "TV Haßfurt II",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": null
+      },
+      {
+       "nr": 59,
+       "zeit": "16:30",
+       "heim": "DJK Schweinfurt I",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 60,
+       "zeit": "16:55",
+       "heim": "TV Haßfurt II",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 13,
+     "datum": "2027-03-06",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 61,
+       "zeit": "14:50",
+       "heim": "TV Haßfurt II",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 62,
+       "zeit": "15:15",
+       "heim": "Spvgg Hambach II",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 63,
+       "zeit": "15:40",
+       "heim": "TV Haßfurt II",
+       "gast": "SV Rügheim II",
+       "ergebnis": null
+      },
+      {
+       "nr": 64,
+       "zeit": "16:05",
+       "heim": "Spvgg Hambach II",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 65,
+       "zeit": "16:30",
+       "heim": "TSV Lendershausen II",
+       "gast": "SV Rügheim II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 14,
+     "datum": "2027-03-14",
+     "halle": "DJK Schweinfurt",
+     "spiele": [
+      {
+       "nr": 66,
+       "zeit": "13:15",
+       "heim": "TV Haßfurt II",
+       "gast": "TV Königsberg II",
+       "ergebnis": null
+      },
+      {
+       "nr": 67,
+       "zeit": "13:40",
+       "heim": "SV Löffelsterz II",
+       "gast": "Spvgg Hambach II",
+       "ergebnis": null
+      },
+      {
+       "nr": 68,
+       "zeit": "14:05",
+       "heim": "TV Königsberg II",
+       "gast": "SV Schweinshaupten I",
+       "ergebnis": null
+      },
+      {
+       "nr": 69,
+       "zeit": "14:30",
+       "heim": "TV Haßfurt II",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 70,
+       "zeit": "14:55",
+       "heim": "Spvgg Hambach II",
+       "gast": "SV Rügheim II",
+       "ergebnis": null
+      },
+      {
+       "nr": 71,
+       "zeit": "15:20",
+       "heim": "SV Löffelsterz II",
+       "gast": "DJK Schweinfurt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 72,
+       "zeit": "15:45",
+       "heim": "SV Schweinshaupten I",
+       "gast": "SV Rügheim II",
+       "ergebnis": null
+      }
+     ]
+    }
+   ],
+   "tabellen": {
+    "1": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 14,
+      "koerbe_minus": 7,
+      "differenz": 7,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "SV Rügheim II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 14,
+      "koerbe_minus": 7,
+      "differenz": 7,
+      "punkte": 3
+     },
+     {
+      "platz": 3,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 12,
+      "koerbe_minus": 8,
+      "differenz": 4,
+      "punkte": 3
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Lendershausen II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 10,
+      "koerbe_minus": 13,
+      "differenz": -3,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "Spvgg Hambach II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 6,
+      "verein": "TV Königsberg II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "SV Löffelsterz II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TV Haßfurt II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 2,
+      "koerbe_minus": 17,
+      "differenz": -15,
+      "punkte": 0
+     }
+    ],
+    "2": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim II",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 31,
+      "koerbe_minus": 17,
+      "differenz": 14,
+      "punkte": 9
+     },
+     {
+      "platz": 2,
+      "verein": "Spvgg Hambach II",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 19,
+      "koerbe_minus": 5,
+      "differenz": 14,
+      "punkte": 6
+     },
+     {
+      "platz": 3,
+      "verein": "SV Rügheim I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 14,
+      "koerbe_minus": 7,
+      "differenz": 7,
+      "punkte": 6
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Lendershausen II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 19,
+      "koerbe_minus": 24,
+      "differenz": -5,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 22,
+      "koerbe_minus": 23,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "TV Königsberg II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "SV Löffelsterz II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TV Haßfurt II",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 8,
+      "koerbe_minus": 37,
+      "differenz": -29,
+      "punkte": 0
+     }
+    ],
+    "3": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 27,
+      "koerbe_minus": 14,
+      "differenz": 13,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "Spvgg Hambach II",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 26,
+      "koerbe_minus": 11,
+      "differenz": 15,
+      "punkte": 9
+     },
+     {
+      "platz": 3,
+      "verein": "SV Rügheim II",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 31,
+      "koerbe_minus": 17,
+      "differenz": 14,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Lendershausen II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 19,
+      "koerbe_minus": 24,
+      "differenz": -5,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 17,
+      "koerbe_minus": 5,
+      "differenz": 12,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "TV Haßfurt II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 20,
+      "koerbe_minus": 9,
+      "differenz": 11,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 22,
+      "koerbe_minus": 23,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 8,
+      "koerbe_minus": 37,
+      "differenz": -29,
+      "punkte": 0
+     },
+     {
+      "platz": 9,
+      "verein": "SV Löffelsterz II",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 0,
+      "koerbe_minus": 30,
+      "differenz": -30,
+      "punkte": 0
+     }
+    ],
+    "4": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 48,
+      "koerbe_minus": 22,
+      "differenz": 26,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "SV Rügheim II",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 37,
+      "koerbe_minus": 22,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "Spvgg Hambach II",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 26,
+      "koerbe_minus": 11,
+      "differenz": 15,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 31,
+      "koerbe_minus": 17,
+      "differenz": 14,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Lendershausen II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 19,
+      "koerbe_minus": 24,
+      "differenz": -5,
+      "punkte": 6
+     },
+     {
+      "platz": 6,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 22,
+      "koerbe_minus": 23,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 7,
+      "verein": "TV Haßfurt II",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 20,
+      "koerbe_minus": 24,
+      "differenz": -4,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "SV Löffelsterz II",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 10,
+      "koerbe_minus": 41,
+      "differenz": -31,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 8,
+      "koerbe_minus": 37,
+      "differenz": -29,
+      "punkte": 0
+     }
+    ],
+    "5": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 48,
+      "koerbe_minus": 22,
+      "differenz": 26,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "Spvgg Hambach II",
+      "spiele": 6,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 37,
+      "koerbe_minus": 14,
+      "differenz": 23,
+      "punkte": 15
+     },
+     {
+      "platz": 3,
+      "verein": "SV Rügheim II",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 37,
+      "koerbe_minus": 22,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 42,
+      "koerbe_minus": 25,
+      "differenz": 17,
+      "punkte": 9
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Lendershausen II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 28,
+      "koerbe_minus": 31,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "SV Löffelsterz II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 24,
+      "koerbe_minus": 48,
+      "differenz": -24,
+      "punkte": 6
+     },
+     {
+      "platz": 7,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 22,
+      "koerbe_minus": 23,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TV Haßfurt II",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 20,
+      "koerbe_minus": 24,
+      "differenz": -4,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 6,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 8,
+      "koerbe_minus": 57,
+      "differenz": -49,
+      "punkte": 0
+     }
+    ],
+    "6": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 8,
+      "siege": 8,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 64,
+      "koerbe_minus": 25,
+      "differenz": 39,
+      "punkte": 24
+     },
+     {
+      "platz": 2,
+      "verein": "Spvgg Hambach II",
+      "spiele": 6,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 37,
+      "koerbe_minus": 14,
+      "differenz": 23,
+      "punkte": 15
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Lendershausen II",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 36,
+      "koerbe_minus": 34,
+      "differenz": 2,
+      "punkte": 15
+     },
+     {
+      "platz": 4,
+      "verein": "SV Rügheim II",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 37,
+      "koerbe_minus": 22,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 42,
+      "koerbe_minus": 25,
+      "differenz": 17,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "TV Haßfurt II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 28,
+      "koerbe_minus": 29,
+      "differenz": -1,
+      "punkte": 6
+     },
+     {
+      "platz": 7,
+      "verein": "SV Löffelsterz II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 24,
+      "koerbe_minus": 48,
+      "differenz": -24,
+      "punkte": 6
+     },
+     {
+      "platz": 8,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 26,
+      "koerbe_minus": 30,
+      "differenz": -4,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 8,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 8,
+      "koerbe_plus": 9,
+      "koerbe_minus": 76,
+      "differenz": -67,
+      "punkte": 0
+     }
+    ],
+    "7": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 8,
+      "siege": 8,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 64,
+      "koerbe_minus": 25,
+      "differenz": 39,
+      "punkte": 24
+     },
+     {
+      "platz": 2,
+      "verein": "Spvgg Hambach II",
+      "spiele": 8,
+      "siege": 7,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 51,
+      "koerbe_minus": 18,
+      "differenz": 33,
+      "punkte": 21
+     },
+     {
+      "platz": 3,
+      "verein": "TV Königsberg II",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 58,
+      "koerbe_minus": 30,
+      "differenz": 28,
+      "punkte": 15
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Lendershausen II",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 36,
+      "koerbe_minus": 34,
+      "differenz": 2,
+      "punkte": 15
+     },
+     {
+      "platz": 5,
+      "verein": "SV Rügheim II",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 42,
+      "koerbe_minus": 38,
+      "differenz": 4,
+      "punkte": 12
+     },
+     {
+      "platz": 6,
+      "verein": "TV Haßfurt II",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 39,
+      "koerbe_minus": 40,
+      "differenz": -1,
+      "punkte": 9
+     },
+     {
+      "platz": 7,
+      "verein": "SV Löffelsterz II",
+      "spiele": 6,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 24,
+      "koerbe_minus": 48,
+      "differenz": -24,
+      "punkte": 6
+     },
+     {
+      "platz": 8,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 8,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 7,
+      "koerbe_plus": 31,
+      "koerbe_minus": 45,
+      "differenz": -14,
+      "punkte": 3
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 8,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 8,
+      "koerbe_plus": 9,
+      "koerbe_minus": 76,
+      "differenz": -67,
+      "punkte": 0
+     }
+    ],
+    "8": [
+     {
+      "platz": 1,
+      "verein": "SV Rügheim I",
+      "spiele": 10,
+      "siege": 10,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 86,
+      "koerbe_minus": 28,
+      "differenz": 58,
+      "punkte": 30
+     },
+     {
+      "platz": 2,
+      "verein": "Spvgg Hambach II",
+      "spiele": 8,
+      "siege": 7,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 51,
+      "koerbe_minus": 18,
+      "differenz": 33,
+      "punkte": 21
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Lendershausen II",
+      "spiele": 10,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 44,
+      "koerbe_minus": 45,
+      "differenz": -1,
+      "punkte": 18
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg II",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 58,
+      "koerbe_minus": 30,
+      "differenz": 28,
+      "punkte": 15
+     },
+     {
+      "platz": 5,
+      "verein": "SV Rügheim II",
+      "spiele": 10,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 42,
+      "koerbe_minus": 68,
+      "differenz": -26,
+      "punkte": 12
+     },
+     {
+      "platz": 6,
+      "verein": "TV Haßfurt II",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 39,
+      "koerbe_minus": 40,
+      "differenz": -1,
+      "punkte": 9
+     },
+     {
+      "platz": 7,
+      "verein": "SV Löffelsterz II",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 35,
+      "koerbe_minus": 56,
+      "differenz": -21,
+      "punkte": 9
+     },
+     {
+      "platz": 8,
+      "verein": "DJK Schweinfurt I",
+      "spiele": 10,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 8,
+      "koerbe_plus": 49,
+      "koerbe_minus": 52,
+      "differenz": -3,
+      "punkte": 6
+     },
+     {
+      "platz": 9,
+      "verein": "SV Schweinshaupten I",
+      "spiele": 8,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 8,
+      "koerbe_plus": 9,
+      "koerbe_minus": 76,
+      "differenz": -67,
+      "punkte": 0
+     }
+    ]
+   },
+   "tabellen_spieltag": 8
+  },
+  "2026050046": {
+   "id": "2026050046",
+   "titel": "Bezirksklasse 12/6 - Jugend 12 - 2026/2027",
+   "quelle": "https://www.korbball-bayern.de/programm/tabellen/2026050046",
+   "spieltage": [
+    {
+     "spieltag": 1,
+     "datum": "2026-10-04",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 1,
+       "zeit": "10:00",
+       "heim": "TSV Heidenfeld I",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": [
+        4,
+        2
+       ]
+      },
+      {
+       "nr": 2,
+       "zeit": "10:25",
+       "heim": "TV Königsberg I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        10,
+        0
+       ]
+      },
+      {
+       "nr": 3,
+       "zeit": "10:50",
+       "heim": "TSV Heidenfeld I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        4,
+        2
+       ]
+      },
+      {
+       "nr": 4,
+       "zeit": "11:15",
+       "heim": "TSV Heidenfeld II",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        5,
+        3
+       ]
+      },
+      {
+       "nr": 5,
+       "zeit": "11:40",
+       "heim": "TV Königsberg I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 2,
+     "datum": "2026-10-10",
+     "halle": "Dreiberg-Schule Knetzgau",
+     "spiele": [
+      {
+       "nr": 6,
+       "zeit": "15:15",
+       "heim": "TV Haßfurt I",
+       "gast": "SV Stammheim I",
+       "ergebnis": [
+        4,
+        0
+       ]
+      },
+      {
+       "nr": 7,
+       "zeit": "15:40",
+       "heim": "TSV Heidenfeld I",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        9,
+        2
+       ]
+      },
+      {
+       "nr": 8,
+       "zeit": "16:05",
+       "heim": "TSV Heidenfeld II",
+       "gast": "TV Haßfurt I",
+       "ergebnis": [
+        1,
+        7
+       ]
+      },
+      {
+       "nr": 9,
+       "zeit": "16:30",
+       "heim": "TSV Heidenfeld I",
+       "gast": "SV Stammheim I",
+       "ergebnis": [
+        5,
+        1
+       ]
+      },
+      {
+       "nr": 10,
+       "zeit": "16:55",
+       "heim": "TSV Heidenfeld II",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        6,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 3,
+     "datum": "2026-10-24",
+     "halle": "Dreiberg-Schule Knetzgau",
+     "spiele": [
+      {
+       "nr": 11,
+       "zeit": "10:30",
+       "heim": "TV Königsberg I",
+       "gast": "TV Haßfurt I",
+       "ergebnis": [
+        0,
+        3
+       ]
+      },
+      {
+       "nr": 12,
+       "zeit": "10:55",
+       "heim": "TV Königsberg II",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        0,
+        6
+       ]
+      },
+      {
+       "nr": 13,
+       "zeit": "11:20",
+       "heim": "TV Königsberg I",
+       "gast": "SV Stammheim I",
+       "ergebnis": [
+        5,
+        0
+       ]
+      },
+      {
+       "nr": 14,
+       "zeit": "11:45",
+       "heim": "TV Königsberg II",
+       "gast": "TV Haßfurt I",
+       "ergebnis": [
+        1,
+        11
+       ]
+      },
+      {
+       "nr": 15,
+       "zeit": "12:10",
+       "heim": "SV Löffelsterz I",
+       "gast": "SV Stammheim I",
+       "ergebnis": [
+        5,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 4,
+     "datum": "2026-11-21",
+     "halle": "Realschule Schonungen",
+     "spiele": [
+      {
+       "nr": 16,
+       "zeit": "15:15",
+       "heim": "TSV Heidenfeld II",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        5,
+        5
+       ]
+      },
+      {
+       "nr": 17,
+       "zeit": "15:40",
+       "heim": "SV Löffelsterz I",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        4,
+        0
+       ]
+      },
+      {
+       "nr": 18,
+       "zeit": "16:05",
+       "heim": "TSV Heidenfeld II",
+       "gast": "SV Stammheim I",
+       "ergebnis": [
+        4,
+        1
+       ]
+      },
+      {
+       "nr": 19,
+       "zeit": "16:30",
+       "heim": "TV Königsberg I",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        6,
+        3
+       ]
+      },
+      {
+       "nr": 20,
+       "zeit": "16:55",
+       "heim": "SV Stammheim I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        2,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 5,
+     "datum": "2026-11-28",
+     "halle": "Alexander-von-Humboldt Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 21,
+       "zeit": "15:15",
+       "heim": "TV Königsberg II",
+       "gast": "SV Stammheim I",
+       "ergebnis": [
+        1,
+        9
+       ]
+      },
+      {
+       "nr": 22,
+       "zeit": "15:40",
+       "heim": "TSV Heidenfeld I",
+       "gast": "TV Haßfurt I",
+       "ergebnis": [
+        8,
+        1
+       ]
+      },
+      {
+       "nr": 23,
+       "zeit": "16:05",
+       "heim": "SV Stammheim I",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        6,
+        0
+       ]
+      },
+      {
+       "nr": 24,
+       "zeit": "16:30",
+       "heim": "TSV Heidenfeld I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        17,
+        1
+       ]
+      },
+      {
+       "nr": 25,
+       "zeit": "16:55",
+       "heim": "TV Haßfurt I",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 6,
+     "datum": "2026-12-05",
+     "halle": "Sport- und Kulturzentrum Obertheres",
+     "spiele": [
+      {
+       "nr": 26,
+       "zeit": "15:30",
+       "heim": "TSV Heidenfeld II",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": [
+        2,
+        4
+       ]
+      },
+      {
+       "nr": 27,
+       "zeit": "15:55",
+       "heim": "TV Königsberg II",
+       "gast": "TV Obertheres I",
+       "ergebnis": [
+        3,
+        11
+       ]
+      },
+      {
+       "nr": 28,
+       "zeit": "16:20",
+       "heim": "SV Löffelsterz I",
+       "gast": "TV Haßfurt I",
+       "ergebnis": [
+        3,
+        3
+       ]
+      },
+      {
+       "nr": 29,
+       "zeit": "16:45",
+       "heim": "TV Obertheres I",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": [
+        5,
+        7
+       ]
+      },
+      {
+       "nr": 30,
+       "zeit": "17:10",
+       "heim": "TV Haßfurt I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        6,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 7,
+     "datum": "2026-12-20",
+     "halle": "Herlindenhalle Herlheim",
+     "spiele": [
+      {
+       "nr": 31,
+       "zeit": "10:00",
+       "heim": "TSV Heidenfeld I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        4,
+        4
+       ]
+      },
+      {
+       "nr": 32,
+       "zeit": "10:25",
+       "heim": "SV Stammheim I",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": [
+        2,
+        3
+       ]
+      },
+      {
+       "nr": 33,
+       "zeit": "10:50",
+       "heim": "TV Königsberg II",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        2,
+        12
+       ]
+      },
+      {
+       "nr": 34,
+       "zeit": "11:15",
+       "heim": "TSV Heidenfeld II",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": [
+        2,
+        7
+       ]
+      },
+      {
+       "nr": 35,
+       "zeit": "11:40",
+       "heim": "SV Stammheim I",
+       "gast": "TV Königsberg II",
+       "ergebnis": [
+        8,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 8,
+     "datum": "2027-01-16",
+     "halle": "Alexander-von-Humboldt Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 36,
+       "zeit": "15:15",
+       "heim": "TV Königsberg II",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": null
+      },
+      {
+       "nr": 37,
+       "zeit": "15:40",
+       "heim": "SV Löffelsterz I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 38,
+       "zeit": "16:05",
+       "heim": "TV Obertheres I",
+       "gast": "TV Königsberg II",
+       "ergebnis": null
+      },
+      {
+       "nr": 39,
+       "zeit": "16:30",
+       "heim": "SV Löffelsterz I",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": null
+      },
+      {
+       "nr": 40,
+       "zeit": "16:55",
+       "heim": "TV Obertheres I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 9,
+     "datum": "2027-02-21",
+     "halle": "Sport- und Kulturzentrum Obertheres",
+     "spiele": [
+      {
+       "nr": 41,
+       "zeit": "14:50",
+       "heim": "TV Haßfurt I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 42,
+       "zeit": "15:15",
+       "heim": "TV Obertheres I",
+       "gast": "SV Stammheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 43,
+       "zeit": "15:40",
+       "heim": "TV Haßfurt I",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 44,
+       "zeit": "16:05",
+       "heim": "TV Obertheres I",
+       "gast": "SV Löffelsterz I",
+       "ergebnis": null
+      },
+      {
+       "nr": 45,
+       "zeit": "16:30",
+       "heim": "SV Stammheim I",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 10,
+     "datum": "2027-03-06",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 46,
+       "zeit": "12:30",
+       "heim": "SV Stammheim I",
+       "gast": "TV Haßfurt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 47,
+       "zeit": "12:55",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 48,
+       "zeit": "13:20",
+       "heim": "TV Obertheres I",
+       "gast": "TV Haßfurt I",
+       "ergebnis": null
+      },
+      {
+       "nr": 49,
+       "zeit": "13:45",
+       "heim": "SV Stammheim I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 50,
+       "zeit": "14:10",
+       "heim": "TV Obertheres I",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 11,
+     "datum": "2027-03-13",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 51,
+       "zeit": "14:15",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": null
+      },
+      {
+       "nr": 52,
+       "zeit": "14:40",
+       "heim": "SV Löffelsterz I",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 53,
+       "zeit": "15:05",
+       "heim": "TV Haßfurt I",
+       "gast": "TSV Heidenfeld II",
+       "ergebnis": null
+      },
+      {
+       "nr": 54,
+       "zeit": "15:30",
+       "heim": "SV Löffelsterz I",
+       "gast": "TV Königsberg II",
+       "ergebnis": null
+      },
+      {
+       "nr": 55,
+       "zeit": "15:55",
+       "heim": "TV Haßfurt I",
+       "gast": "TV Königsberg I",
+       "ergebnis": null
+      },
+      {
+       "nr": 56,
+       "zeit": "16:20",
+       "heim": "TV Königsberg II",
+       "gast": "TSV Heidenfeld I",
+       "ergebnis": null
+      }
+     ]
+    }
+   ],
+   "tabellen": {
+    "1": [
+     {
+      "platz": 1,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 8,
+      "koerbe_minus": 4,
+      "differenz": 4,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 12,
+      "koerbe_minus": 3,
+      "differenz": 9,
+      "punkte": 3
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 7,
+      "koerbe_minus": 7,
+      "differenz": 0,
+      "punkte": 3
+     },
+     {
+      "platz": 4,
+      "verein": "SV Löffelsterz I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 5,
+      "koerbe_minus": 6,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "TV Haßfurt I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 6,
+      "verein": "SV Stammheim I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "TV Obertheres I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 3,
+      "koerbe_minus": 15,
+      "differenz": -12,
+      "punkte": 0
+     }
+    ],
+    "2": [
+     {
+      "platz": 1,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 22,
+      "koerbe_minus": 7,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "TV Haßfurt I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 11,
+      "koerbe_minus": 1,
+      "differenz": 10,
+      "punkte": 6
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 14,
+      "koerbe_minus": 16,
+      "differenz": -2,
+      "punkte": 6
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 12,
+      "koerbe_minus": 3,
+      "differenz": 9,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "SV Löffelsterz I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 5,
+      "koerbe_minus": 6,
+      "differenz": -1,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "SV Stammheim I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 1,
+      "koerbe_minus": 9,
+      "differenz": -8,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "TV Obertheres I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 4,
+      "koerbe_minus": 15,
+      "differenz": -11,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 3,
+      "koerbe_minus": 15,
+      "differenz": -12,
+      "punkte": 0
+     }
+    ],
+    "3": [
+     {
+      "platz": 1,
+      "verein": "TV Haßfurt I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 25,
+      "koerbe_minus": 2,
+      "differenz": 23,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 22,
+      "koerbe_minus": 7,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "SV Löffelsterz I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 16,
+      "koerbe_minus": 9,
+      "differenz": 7,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 17,
+      "koerbe_minus": 6,
+      "differenz": 11,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 14,
+      "koerbe_minus": 16,
+      "differenz": -2,
+      "punkte": 6
+     },
+     {
+      "platz": 6,
+      "verein": "TV Obertheres I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 4,
+      "koerbe_minus": 15,
+      "differenz": -11,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "SV Stammheim I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 4,
+      "koerbe_minus": 19,
+      "differenz": -15,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 4,
+      "koerbe_minus": 32,
+      "differenz": -28,
+      "punkte": 0
+     }
+    ],
+    "4": [
+     {
+      "platz": 1,
+      "verein": "SV Löffelsterz I",
+      "spiele": 6,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 27,
+      "koerbe_minus": 11,
+      "differenz": 16,
+      "punkte": 15
+     },
+     {
+      "platz": 2,
+      "verein": "TV Haßfurt I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 25,
+      "koerbe_minus": 2,
+      "differenz": 23,
+      "punkte": 12
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 22,
+      "koerbe_minus": 7,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 28,
+      "koerbe_minus": 14,
+      "differenz": 14,
+      "punkte": 10
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 23,
+      "koerbe_minus": 22,
+      "differenz": 1,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "TV Obertheres I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 7,
+      "koerbe_minus": 25,
+      "differenz": -18,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "SV Stammheim I",
+      "spiele": 6,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 7,
+      "koerbe_minus": 30,
+      "differenz": -23,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 4,
+      "koerbe_minus": 32,
+      "differenz": -28,
+      "punkte": 0
+     }
+    ],
+    "5": [
+     {
+      "platz": 1,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 47,
+      "koerbe_minus": 9,
+      "differenz": 38,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "SV Löffelsterz I",
+      "spiele": 6,
+      "siege": 5,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 27,
+      "koerbe_minus": 11,
+      "differenz": 16,
+      "punkte": 15
+     },
+     {
+      "platz": 3,
+      "verein": "TV Haßfurt I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 29,
+      "koerbe_minus": 14,
+      "differenz": 15,
+      "punkte": 12
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 28,
+      "koerbe_minus": 14,
+      "differenz": 14,
+      "punkte": 10
+     },
+     {
+      "platz": 5,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 23,
+      "koerbe_minus": 22,
+      "differenz": 1,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "SV Stammheim I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 22,
+      "koerbe_minus": 31,
+      "differenz": -9,
+      "punkte": 6
+     },
+     {
+      "platz": 7,
+      "verein": "TV Obertheres I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 11,
+      "koerbe_minus": 34,
+      "differenz": -23,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 6,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 6,
+      "koerbe_minus": 58,
+      "differenz": -52,
+      "punkte": 0
+     }
+    ],
+    "6": [
+     {
+      "platz": 1,
+      "verein": "SV Löffelsterz I",
+      "spiele": 8,
+      "siege": 6,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 34,
+      "koerbe_minus": 16,
+      "differenz": 18,
+      "punkte": 19
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 47,
+      "koerbe_minus": 9,
+      "differenz": 38,
+      "punkte": 18
+     },
+     {
+      "platz": 3,
+      "verein": "TV Haßfurt I",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 17,
+      "differenz": 21,
+      "punkte": 16
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 32,
+      "koerbe_minus": 31,
+      "differenz": 1,
+      "punkte": 13
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 28,
+      "koerbe_minus": 14,
+      "differenz": 14,
+      "punkte": 10
+     },
+     {
+      "platz": 6,
+      "verein": "SV Stammheim I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 22,
+      "koerbe_minus": 31,
+      "differenz": -9,
+      "punkte": 6
+     },
+     {
+      "platz": 7,
+      "verein": "TV Obertheres I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 27,
+      "koerbe_minus": 44,
+      "differenz": -17,
+      "punkte": 6
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 8,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 8,
+      "koerbe_plus": 9,
+      "koerbe_minus": 75,
+      "differenz": -66,
+      "punkte": 0
+     }
+    ],
+    "7": [
+     {
+      "platz": 1,
+      "verein": "TSV Heidenfeld I",
+      "spiele": 8,
+      "siege": 7,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 58,
+      "koerbe_minus": 15,
+      "differenz": 43,
+      "punkte": 22
+     },
+     {
+      "platz": 2,
+      "verein": "SV Löffelsterz I",
+      "spiele": 8,
+      "siege": 6,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 34,
+      "koerbe_minus": 16,
+      "differenz": 18,
+      "punkte": 19
+     },
+     {
+      "platz": 3,
+      "verein": "TV Haßfurt I",
+      "spiele": 8,
+      "siege": 5,
+      "unentschieden": 1,
+      "niederlagen": 2,
+      "koerbe_plus": 38,
+      "koerbe_minus": 17,
+      "differenz": 21,
+      "punkte": 16
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Heidenfeld II",
+      "spiele": 10,
+      "siege": 5,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 37,
+      "koerbe_minus": 40,
+      "differenz": -3,
+      "punkte": 16
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 2,
+      "niederlagen": 2,
+      "koerbe_plus": 44,
+      "koerbe_minus": 20,
+      "differenz": 24,
+      "punkte": 14
+     },
+     {
+      "platz": 6,
+      "verein": "SV Stammheim I",
+      "spiele": 10,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 7,
+      "koerbe_plus": 32,
+      "koerbe_minus": 38,
+      "differenz": -6,
+      "punkte": 9
+     },
+     {
+      "platz": 7,
+      "verein": "TV Obertheres I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 6,
+      "koerbe_plus": 27,
+      "koerbe_minus": 44,
+      "differenz": -17,
+      "punkte": 6
+     },
+     {
+      "platz": 8,
+      "verein": "TV Königsberg II",
+      "spiele": 10,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 10,
+      "koerbe_plus": 15,
+      "koerbe_minus": 95,
+      "differenz": -80,
+      "punkte": 0
+     }
+    ]
+   },
+   "tabellen_spieltag": 7
+  },
+  "2026050065": {
+   "id": "2026050065",
+   "titel": "Bezirksklasse 9/5 - Jugend 9 - 2026/2027",
+   "quelle": "https://www.korbball-bayern.de/programm/tabellen/2026050065",
+   "spieltage": [
+    {
+     "spieltag": 1,
+     "datum": "2026-10-17",
+     "halle": "Paul-Maar-Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 1,
+       "zeit": "10:30",
+       "heim": "TSV Lendershausen I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": [
+        2,
+        1
+       ]
+      },
+      {
+       "nr": 2,
+       "zeit": "10:55",
+       "heim": "HSV Birnfeld I",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": [
+        3,
+        1
+       ]
+      },
+      {
+       "nr": 3,
+       "zeit": "11:20",
+       "heim": "TSV Lendershausen I",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": [
+        4,
+        0
+       ]
+      },
+      {
+       "nr": 4,
+       "zeit": "11:45",
+       "heim": "TSV Lendershausen II",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": [
+        0,
+        5
+       ]
+      },
+      {
+       "nr": 5,
+       "zeit": "12:10",
+       "heim": "HSV Birnfeld I",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": [
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 2,
+     "datum": "2026-10-25",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 6,
+       "zeit": "13:15",
+       "heim": "SV Rügheim I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        0,
+        0
+       ]
+      },
+      {
+       "nr": 7,
+       "zeit": "13:40",
+       "heim": "TSV Lendershausen I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        4,
+        3
+       ]
+      },
+      {
+       "nr": 8,
+       "zeit": "14:05",
+       "heim": "TSV Lendershausen II",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        1,
+        1
+       ]
+      },
+      {
+       "nr": 9,
+       "zeit": "14:30",
+       "heim": "TSV Lendershausen I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        3,
+        2
+       ]
+      },
+      {
+       "nr": 10,
+       "zeit": "14:55",
+       "heim": "TSV Lendershausen II",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 3,
+     "datum": "2026-11-21",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 11,
+       "zeit": "12:45",
+       "heim": "HSV Birnfeld I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        7,
+        0
+       ]
+      },
+      {
+       "nr": 12,
+       "zeit": "13:10",
+       "heim": "HSV Birnfeld II",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": [
+        1,
+        3
+       ]
+      },
+      {
+       "nr": 13,
+       "zeit": "13:35",
+       "heim": "HSV Birnfeld I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        7,
+        1
+       ]
+      },
+      {
+       "nr": 14,
+       "zeit": "14:00",
+       "heim": "HSV Birnfeld II",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        2,
+        1
+       ]
+      },
+      {
+       "nr": 15,
+       "zeit": "14:25",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 4,
+     "datum": "2026-11-28",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 16,
+       "zeit": "16:10",
+       "heim": "HSV Birnfeld II",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        3,
+        1
+       ]
+      },
+      {
+       "nr": 17,
+       "zeit": "16:35",
+       "heim": "TSV Lendershausen I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        4,
+        0
+       ]
+      },
+      {
+       "nr": 18,
+       "zeit": "17:00",
+       "heim": "SV Friesenhausen I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        2,
+        1
+       ]
+      },
+      {
+       "nr": 19,
+       "zeit": "17:25",
+       "heim": "TSV Lendershausen I",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": [
+        3,
+        2
+       ]
+      },
+      {
+       "nr": 20,
+       "zeit": "17:50",
+       "heim": "SV Rügheim I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 5,
+     "datum": "2026-12-05",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 21,
+       "zeit": "15:15",
+       "heim": "TSV Lendershausen II",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": [
+        0,
+        4
+       ]
+      },
+      {
+       "nr": 22,
+       "zeit": "15:40",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        3,
+        0
+       ]
+      },
+      {
+       "nr": 23,
+       "zeit": "16:05",
+       "heim": "TSV Lendershausen II",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": [
+        0,
+        2
+       ]
+      },
+      {
+       "nr": 24,
+       "zeit": "16:30",
+       "heim": "HSV Birnfeld I",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        5,
+        0
+       ]
+      },
+      {
+       "nr": 25,
+       "zeit": "16:55",
+       "heim": "SV Friesenhausen I",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": [
+        2,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 6,
+     "datum": "2026-12-19",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 26,
+       "zeit": "13:00",
+       "heim": "TSV Lendershausen II",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": [
+        0,
+        4
+       ]
+      },
+      {
+       "nr": 27,
+       "zeit": "13:25",
+       "heim": "HSV Birnfeld II",
+       "gast": "TV Königsberg I",
+       "ergebnis": [
+        0,
+        1
+       ]
+      },
+      {
+       "nr": 28,
+       "zeit": "13:50",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "SV Rügheim I",
+       "ergebnis": [
+        3,
+        1
+       ]
+      },
+      {
+       "nr": 29,
+       "zeit": "14:15",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": [
+        4,
+        0
+       ]
+      },
+      {
+       "nr": 30,
+       "zeit": "14:40",
+       "heim": "SV Rügheim I",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "spieltag": 7,
+     "datum": "2027-01-23",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 31,
+       "zeit": "13:00",
+       "heim": "SV Rügheim I",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": null
+      },
+      {
+       "nr": 32,
+       "zeit": "13:25",
+       "heim": "TV Königsberg I",
+       "gast": "SV Friesenhausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 33,
+       "zeit": "13:50",
+       "heim": "SV Rügheim I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 34,
+       "zeit": "14:15",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Goßmannsdorf I",
+       "ergebnis": null
+      },
+      {
+       "nr": 35,
+       "zeit": "14:40",
+       "heim": "SV Friesenhausen I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 8,
+     "datum": "2027-01-31",
+     "halle": "Paul-Maar-Halle Schweinfurt",
+     "spiele": [
+      {
+       "nr": 36,
+       "zeit": "10:00",
+       "heim": "TSV Lendershausen I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 37,
+       "zeit": "10:25",
+       "heim": "SV Friesenhausen I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 38,
+       "zeit": "10:50",
+       "heim": "HSV Birnfeld II",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 39,
+       "zeit": "11:15",
+       "heim": "TSV Lendershausen II",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 40,
+       "zeit": "11:40",
+       "heim": "SV Friesenhausen I",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 9,
+     "datum": "2027-02-21",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 41,
+       "zeit": "10:00",
+       "heim": "HSV Birnfeld II",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 42,
+       "zeit": "10:25",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 43,
+       "zeit": "10:50",
+       "heim": "TV Königsberg I",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": null
+      },
+      {
+       "nr": 44,
+       "zeit": "11:15",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 45,
+       "zeit": "11:40",
+       "heim": "TV Königsberg I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 10,
+     "datum": "2027-03-07",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 46,
+       "zeit": "10:00",
+       "heim": "SV Friesenhausen I",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 47,
+       "zeit": "10:25",
+       "heim": "HSV Birnfeld I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 48,
+       "zeit": "10:50",
+       "heim": "TV Königsberg I",
+       "gast": "SV Rügheim I",
+       "ergebnis": null
+      },
+      {
+       "nr": 49,
+       "zeit": "11:15",
+       "heim": "SV Friesenhausen I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 50,
+       "zeit": "11:40",
+       "heim": "TV Königsberg I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      }
+     ]
+    },
+    {
+     "spieltag": 11,
+     "datum": "2027-03-14",
+     "halle": "Mittelschule Hofheim",
+     "spiele": [
+      {
+       "nr": 51,
+       "zeit": "10:00",
+       "heim": "HSV Birnfeld I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 52,
+       "zeit": "10:25",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      },
+      {
+       "nr": 53,
+       "zeit": "10:50",
+       "heim": "SV Rügheim I",
+       "gast": "TSV Lendershausen II",
+       "ergebnis": null
+      },
+      {
+       "nr": 54,
+       "zeit": "11:15",
+       "heim": "TSV Goßmannsdorf I",
+       "gast": "HSV Birnfeld II",
+       "ergebnis": null
+      },
+      {
+       "nr": 55,
+       "zeit": "11:40",
+       "heim": "SV Rügheim I",
+       "gast": "HSV Birnfeld I",
+       "ergebnis": null
+      },
+      {
+       "nr": 56,
+       "zeit": "12:05",
+       "heim": "HSV Birnfeld II",
+       "gast": "TSV Lendershausen I",
+       "ergebnis": null
+      }
+     ]
+    }
+   ],
+   "tabellen": {
+    "1": [
+     {
+      "platz": 1,
+      "verein": "TSV Lendershausen I",
+      "spiele": 2,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 6,
+      "koerbe_minus": 1,
+      "differenz": 5,
+      "punkte": 6
+     },
+     {
+      "platz": 2,
+      "verein": "HSV Birnfeld I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 4,
+      "koerbe_minus": 2,
+      "differenz": 2,
+      "punkte": 4
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 6,
+      "koerbe_minus": 3,
+      "differenz": 3,
+      "punkte": 3
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Goßmannsdorf I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 1,
+      "koerbe_minus": 5,
+      "differenz": -4,
+      "punkte": 1
+     },
+     {
+      "platz": 5,
+      "verein": "SV Rügheim I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 6,
+      "verein": "SV Friesenhausen I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 0,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 0,
+      "koerbe_minus": 0,
+      "differenz": 0,
+      "punkte": 0
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Lendershausen II",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 1,
+      "koerbe_minus": 7,
+      "differenz": -6,
+      "punkte": 0
+     }
+    ],
+    "2": [
+     {
+      "platz": 1,
+      "verein": "TSV Lendershausen I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 13,
+      "koerbe_minus": 6,
+      "differenz": 7,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "HSV Birnfeld I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 4,
+      "koerbe_minus": 2,
+      "differenz": 2,
+      "punkte": 4
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld II",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 6,
+      "koerbe_minus": 3,
+      "differenz": 3,
+      "punkte": 3
+     },
+     {
+      "platz": 4,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 6,
+      "koerbe_minus": 4,
+      "differenz": 2,
+      "punkte": 3
+     },
+     {
+      "platz": 5,
+      "verein": "SV Rügheim I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 2,
+      "niederlagen": 0,
+      "koerbe_plus": 1,
+      "koerbe_minus": 1,
+      "differenz": 0,
+      "punkte": 2
+     },
+     {
+      "platz": 6,
+      "verein": "SV Friesenhausen I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 2,
+      "koerbe_minus": 3,
+      "differenz": -1,
+      "punkte": 1
+     },
+     {
+      "platz": 7,
+      "verein": "TSV Goßmannsdorf I",
+      "spiele": 2,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 1,
+      "koerbe_minus": 5,
+      "differenz": -4,
+      "punkte": 1
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Lendershausen II",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 2,
+      "koerbe_minus": 11,
+      "differenz": -9,
+      "punkte": 1
+     }
+    ],
+    "3": [
+     {
+      "platz": 1,
+      "verein": "TSV Lendershausen I",
+      "spiele": 4,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 13,
+      "koerbe_minus": 6,
+      "differenz": 7,
+      "punkte": 12
+     },
+     {
+      "platz": 2,
+      "verein": "HSV Birnfeld I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 18,
+      "koerbe_minus": 3,
+      "differenz": 15,
+      "punkte": 10
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Goßmannsdorf I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 7,
+      "koerbe_minus": 8,
+      "differenz": -1,
+      "punkte": 7
+     },
+     {
+      "platz": 4,
+      "verein": "HSV Birnfeld II",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 0,
+      "niederlagen": 2,
+      "koerbe_plus": 9,
+      "koerbe_minus": 7,
+      "differenz": 2,
+      "punkte": 6
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 2,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 1,
+      "koerbe_plus": 6,
+      "koerbe_minus": 4,
+      "differenz": 2,
+      "punkte": 3
+     },
+     {
+      "platz": 6,
+      "verein": "SV Rügheim I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 2,
+      "niederlagen": 2,
+      "koerbe_plus": 2,
+      "koerbe_minus": 10,
+      "differenz": -8,
+      "punkte": 2
+     },
+     {
+      "platz": 7,
+      "verein": "SV Friesenhausen I",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 5,
+      "koerbe_minus": 13,
+      "differenz": -8,
+      "punkte": 1
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Lendershausen II",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 2,
+      "koerbe_minus": 11,
+      "differenz": -9,
+      "punkte": 1
+     }
+    ],
+    "4": [
+     {
+      "platz": 1,
+      "verein": "TSV Lendershausen I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 20,
+      "koerbe_minus": 8,
+      "differenz": 12,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "HSV Birnfeld I",
+      "spiele": 4,
+      "siege": 3,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 18,
+      "koerbe_minus": 3,
+      "differenz": 15,
+      "punkte": 10
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 14,
+      "koerbe_minus": 11,
+      "differenz": 3,
+      "punkte": 9
+     },
+     {
+      "platz": 4,
+      "verein": "TSV Goßmannsdorf I",
+      "spiele": 4,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 7,
+      "koerbe_minus": 8,
+      "differenz": -1,
+      "punkte": 7
+     },
+     {
+      "platz": 5,
+      "verein": "SV Rügheim I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 2,
+      "niederlagen": 3,
+      "koerbe_plus": 4,
+      "koerbe_minus": 15,
+      "differenz": -11,
+      "punkte": 5
+     },
+     {
+      "platz": 6,
+      "verein": "SV Friesenhausen I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 1,
+      "niederlagen": 4,
+      "koerbe_plus": 8,
+      "koerbe_minus": 17,
+      "differenz": -9,
+      "punkte": 4
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 4,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 8,
+      "koerbe_minus": 8,
+      "differenz": 0,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Lendershausen II",
+      "spiele": 4,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 3,
+      "koerbe_plus": 2,
+      "koerbe_minus": 11,
+      "differenz": -9,
+      "punkte": 1
+     }
+    ],
+    "5": [
+     {
+      "platz": 1,
+      "verein": "TSV Lendershausen I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 20,
+      "koerbe_minus": 8,
+      "differenz": 12,
+      "punkte": 18
+     },
+     {
+      "platz": 2,
+      "verein": "HSV Birnfeld I",
+      "spiele": 6,
+      "siege": 5,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 27,
+      "koerbe_minus": 3,
+      "differenz": 24,
+      "punkte": 16
+     },
+     {
+      "platz": 3,
+      "verein": "TSV Goßmannsdorf I",
+      "spiele": 6,
+      "siege": 4,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 14,
+      "koerbe_minus": 10,
+      "differenz": 4,
+      "punkte": 13
+     },
+     {
+      "platz": 4,
+      "verein": "HSV Birnfeld II",
+      "spiele": 6,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 3,
+      "koerbe_plus": 14,
+      "koerbe_minus": 11,
+      "differenz": 3,
+      "punkte": 9
+     },
+     {
+      "platz": 5,
+      "verein": "SV Friesenhausen I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 5,
+      "koerbe_plus": 12,
+      "koerbe_minus": 21,
+      "differenz": -9,
+      "punkte": 7
+     },
+     {
+      "platz": 6,
+      "verein": "SV Rügheim I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 2,
+      "niederlagen": 3,
+      "koerbe_plus": 4,
+      "koerbe_minus": 15,
+      "differenz": -11,
+      "punkte": 5
+     },
+     {
+      "platz": 7,
+      "verein": "TV Königsberg I",
+      "spiele": 6,
+      "siege": 1,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 8,
+      "koerbe_minus": 16,
+      "differenz": -8,
+      "punkte": 3
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Lendershausen II",
+      "spiele": 6,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 5,
+      "koerbe_plus": 2,
+      "koerbe_minus": 17,
+      "differenz": -15,
+      "punkte": 1
+     }
+    ],
+    "6": [
+     {
+      "platz": 1,
+      "verein": "TSV Goßmannsdorf I",
+      "spiele": 8,
+      "siege": 6,
+      "unentschieden": 1,
+      "niederlagen": 1,
+      "koerbe_plus": 21,
+      "koerbe_minus": 11,
+      "differenz": 10,
+      "punkte": 19
+     },
+     {
+      "platz": 2,
+      "verein": "TSV Lendershausen I",
+      "spiele": 6,
+      "siege": 6,
+      "unentschieden": 0,
+      "niederlagen": 0,
+      "koerbe_plus": 20,
+      "koerbe_minus": 8,
+      "differenz": 12,
+      "punkte": 18
+     },
+     {
+      "platz": 3,
+      "verein": "HSV Birnfeld I",
+      "spiele": 6,
+      "siege": 5,
+      "unentschieden": 1,
+      "niederlagen": 0,
+      "koerbe_plus": 27,
+      "koerbe_minus": 3,
+      "differenz": 24,
+      "punkte": 16
+     },
+     {
+      "platz": 4,
+      "verein": "HSV Birnfeld II",
+      "spiele": 8,
+      "siege": 4,
+      "unentschieden": 0,
+      "niederlagen": 4,
+      "koerbe_plus": 16,
+      "koerbe_minus": 13,
+      "differenz": 3,
+      "punkte": 12
+     },
+     {
+      "platz": 5,
+      "verein": "TV Königsberg I",
+      "spiele": 8,
+      "siege": 3,
+      "unentschieden": 0,
+      "niederlagen": 5,
+      "koerbe_plus": 13,
+      "koerbe_minus": 16,
+      "differenz": -3,
+      "punkte": 9
+     },
+     {
+      "platz": 6,
+      "verein": "SV Friesenhausen I",
+      "spiele": 8,
+      "siege": 2,
+      "unentschieden": 1,
+      "niederlagen": 5,
+      "koerbe_plus": 12,
+      "koerbe_minus": 21,
+      "differenz": -9,
+      "punkte": 7
+     },
+     {
+      "platz": 7,
+      "verein": "SV Rügheim I",
+      "spiele": 8,
+      "siege": 1,
+      "unentschieden": 2,
+      "niederlagen": 5,
+      "koerbe_plus": 6,
+      "koerbe_minus": 20,
+      "differenz": -14,
+      "punkte": 5
+     },
+     {
+      "platz": 8,
+      "verein": "TSV Lendershausen II",
+      "spiele": 8,
+      "siege": 0,
+      "unentschieden": 1,
+      "niederlagen": 7,
+      "koerbe_plus": 2,
+      "koerbe_minus": 25,
+      "differenz": -23,
+      "punkte": 1
+     }
+    ]
+   },
+   "tabellen_spieltag": 6
+  }
+ },
+ "datenstand": "20.12.2026",
+ "hash": "000b5e1bd556380cc92f1791b13dc8d166fa8866fd26380264a60798f9bc363b",
+ "aktualisiert": "2026-12-20T14:01:58"
+}
