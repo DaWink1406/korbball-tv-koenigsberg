@@ -1,0 +1,37 @@
+name: Korbball-Daten aktualisieren
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: korbball-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Berlin
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Daten von korbball-bayern.de aktualisieren
+        run: python3 scripts/update_data.py
+
+      - name: Änderungen committen und pushen
+        run: |
+          if git diff --quiet; then
+            echo "Keine Änderung – nichts zu committen."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html data.json
+          git commit -m "Korbball-Daten aktualisiert ($(date +%d.%m.%Y))"
+          git push
